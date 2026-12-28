@@ -49,7 +49,8 @@ This diagram shows how stage 2 ran. It works like stage 1, but with approved que
 | `model.bin`, `model.json` | The model's learned numbers (21 MB) and where each table starts |
 | `word-pieces.json` | The model's 2,000 word pieces |
 | `topic-words.json` | The words the topic check looks for |
-| `training-chart.png` | The chart on this page |
+| `training-chart.png`, `training-loop.png`, `training-loop-answers.png` | The pictures on this page |
+| `training-overview.png` | The whole training part in one picture. The step numbers belong to the author's own guide |
 
 ## Sources and licence
 
