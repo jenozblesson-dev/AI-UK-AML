@@ -13,7 +13,6 @@ Nothing to install and no sign-in. The model (about 21 MB) loads into your brows
 ## At a glance
 
 | | |
-| --- | --- |
 | **Type** | Small transformer language model |
 | **Size** | 5 million parameters, 6 layers, 2,000 word pieces |
 | **Subject** | Eight AML duties of a UK firm |
