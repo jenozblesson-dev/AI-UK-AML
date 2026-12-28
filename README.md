@@ -16,6 +16,10 @@ The model was built from nothing on 26 and 27 December 2026. No ready-made or op
 4. **Stage 2: learn to answer.** It practised 1,650 questions, written from 203 approved question and answer pairs.
 5. **Test it.** It was marked on questions it had not practised, and then once on a hidden final test.
 
+This diagram shows how stage 1 ran.
+
+![Flow chart: one training step picks 32 passages, predicts, compares and adjusts. After 250 steps the model is tested, and this repeats until the loss on unseen text stops falling.](training-loop.png)
+
 This chart shows stage 1. The loss measures how wrong the predictions are, so lower is better. After step 1,500 the result on unseen text stopped improving, so the version from step 1,500 was kept.
 
 ![Loss during stage 1. The loss on practice text keeps falling. The loss on unseen text is lowest at step 1,500.](training-chart.png)
