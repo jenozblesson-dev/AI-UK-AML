@@ -6,12 +6,25 @@ UK AML is a small language model built from scratch as a personal learning proje
 
 It is a practice model. Its answers can be wrong. Do not rely on them, and always check the official guidance.
 
-## How it works
+## How it was built
 
-- A GPT-style model with 6 layers and 5,316,608 learned numbers. No ready-made or open model was used: every number started random.
-- It read UK legislation and HMRC guidance first, then practised on approved questions and answers.
-- On this page the model runs inside your own browser (`ukaml.js`, plain JavaScript, no library). There is no server: your questions are not sent anywhere.
+The model was built from nothing on 26 and 27 December 2026. No ready-made or open model was used.
+
+1. **Collect the text.** UK legislation and HMRC guidance on anti-money laundering were downloaded, cleaned and cut into 2,000 different word pieces.
+2. **Design the model.** It is a small transformer with 6 layers and 5,316,608 parameters. A parameter is a number inside the model that affects its predictions. At the start, all of them were small random numbers.
+3. **Stage 1: learn the language of the rules.** The model read the documents and practised predicting the next word piece.
+4. **Stage 2: learn to answer.** It practised 1,650 questions, written from 203 approved question and answer pairs.
+5. **Test it.** It was marked on questions it had not practised, and then once on a hidden final test.
+
+This chart shows stage 1. The loss measures how wrong the predictions are, so lower is better. After step 1,500 the result on unseen text stopped improving, so the version from step 1,500 was kept.
+
+![Loss during stage 1. The loss on practice text keeps falling. The loss on unseen text is lowest at step 1,500.](training-chart.png)
+
+## What happens to a question
+
+- The model runs inside your own browser (`ukaml.js`, plain JavaScript, no library). There is no server: your questions are not sent anywhere.
 - A topic check runs first. Questions with none of the topic words get a fixed reply instead of an answer.
+- The model then writes the answer one word piece at a time. It does not search a document or a list of answers.
 
 ## Measured results (27 December 2026)
 
@@ -28,6 +41,7 @@ It is a practice model. Its answers can be wrong. Do not rely on them, and alway
 | `model.bin`, `model.json` | The model's learned numbers (21 MB) and where each table starts |
 | `word-pieces.json` | The model's 2,000 word pieces |
 | `topic-words.json` | The words the topic check looks for |
+| `training-chart.png` | The chart on this page |
 
 ## Sources and licence
 
