@@ -1,44 +1,94 @@
-# UK AML: a tiny language model in your browser
+# UK AML
 
-**Try it:** https://jenozblesson-dev.github.io/uk-aml-demo/
+**A small AI language model, built from scratch, that answers questions about UK anti-money laundering (AML) rules.**
 
-UK AML is a small language model built from scratch as a personal learning project, with AI tools. It answers questions about the core anti-money laundering duties of a UK firm: customer due diligence, enhanced due diligence, politically exposed persons, risk assessment, ongoing monitoring, suspicious activity reports, record keeping and training.
+### [Try it in your browser](https://jenozblesson-dev.github.io/AI-uk-aml/)
 
-It is a practice model. Its answers can be wrong. Do not rely on them, and always check the official guidance.
+Nothing to install and no sign-in. The model (about 21 MB) loads into your browser and runs there, so your questions are not sent anywhere.
 
-## How it was built
+[![The UK AML chat page, with eight topics to choose from](screenshot.png)](https://jenozblesson-dev.github.io/AI-uk-aml/)
 
-The model was built from nothing on 26 and 27 December 2026. No ready-made or open model was used.
+> This is a personal learning project. Its answers can be wrong. It is not legal or compliance advice.
 
-1. **Collect the text.** UK legislation and HMRC guidance on anti-money laundering were downloaded, cleaned and cut into 2,000 different word pieces.
-2. **Design the model.** It is a small transformer with 6 layers and 5,316,608 parameters. A parameter is a number inside the model that affects its predictions. At the start, all of them were small random numbers.
-3. **Stage 1: learn the language of the rules.** The model read the documents and practised predicting the next word piece.
-4. **Stage 2: learn to answer.** It practised 1,650 questions, written from 203 approved question and answer pairs.
-5. **Test it.** It was marked on questions it had not practised, and then once on a hidden final test.
+## At a glance
 
-This diagram shows how stage 1 ran.
+| | |
+| --- | --- |
+| **Type** | Small transformer language model, trained from random numbers. No ready-made model was used |
+| **Size** | 5,316,608 parameters, 6 layers, 2,000 word pieces |
+| **Subject** | Eight AML duties of a UK firm |
+| **Trained on** | UK legislation and official guidance, then 1,650 practice questions |
+| **Trained with** | Python and PyTorch, on a laptop with a 4 GB graphics card |
+| **Runs on** | Plain JavaScript in your browser, with no server |
+| **Final test** | 36 of 50 hidden questions right |
 
-![Flow chart: one training step picks 32 passages, predicts, compares and adjusts. After 250 steps the model is tested, and this repeats until the loss on unseen text stops falling.](training-loop.png)
+## What you can ask
 
-This chart shows stage 1. The loss measures how wrong the predictions are, so lower is better. After step 1,500 the result on unseen text stopped improving, so the version from step 1,500 was kept.
+| Topic | Example question |
+| --- | --- |
+| Customer due diligence | What is customer due diligence? |
+| Enhanced due diligence | When must a firm apply enhanced due diligence? |
+| Politically exposed persons | What is a politically exposed person? |
+| Risk assessment | Why does a firm need a risk assessment? |
+| Ongoing monitoring | What is ongoing monitoring? |
+| Suspicious activity reports | What is a nominated officer? |
+| Record keeping | How long must customer due diligence records be kept? |
+| Training | Who must receive anti-money laundering training? |
 
-![Loss during stage 1. The loss on practice text keeps falling. The loss on unseen text is lowest at step 1,500.](training-chart.png)
+## How it was trained
 
-This diagram shows how stage 2 ran. It works like stage 1, but with approved questions and answers.
+<img src="training-overview.png" width="560" alt="Flow chart of the training: stage 1 learns to read, stage 2 learns to answer, round 1 is marked, round 2 trains again, and a final test follows">
 
-![Flow chart: one training step picks 32 practice lines, predicts the answers, compares and adjusts. Every 250 steps the model is tested, until 6,000 steps are done.](training-loop-answers.png)
+1. **Learn to read.** The model read UK legislation and official guidance, and practised predicting the next piece of text.
+2. **Learn to answer.** It then practised questions with approved answers, one piece of the answer at a time.
+3. **Mark and improve.** The mistakes from the first round were used to write 26 new practice questions. Then the second stage was trained again.
+4. **Test once.** At the end, it answered 50 hidden questions, once only.
 
-## What happens to a question
+<details>
+<summary><b>See how each training stage worked</b></summary>
 
-- The model runs inside your own browser (`ukaml.js`, plain JavaScript, no library). There is no server: your questions are not sent anywhere.
-- A topic check runs first. Questions with none of the topic words get a fixed reply instead of an answer.
-- The model then writes the answer one word piece at a time. It does not search a document or a list of answers.
+**Stage 1: learn to read**
 
-## Measured results (27 December 2026)
+![Flow chart: pick 32 passages, predict, compare, adjust, and test every 250 steps until the result on unseen text stops improving](training-loop.png)
 
-- Check questions: 194 of 203 right.
-- Final test, 50 questions it had never seen: 36 right, 1 partly right, 13 wrong (marked by an AI, not by a person).
-- This browser version gave the same answers as the original program to all 257 test questions, word for word, at 0.16 to 0.46 seconds per answer on a laptop.
+The chart shows how wrong the predictions were, so lower is better. The result on unseen text was best at step 1,500, so that copy was kept.
+
+![Loss during stage 1. On practice text it keeps falling. On unseen text it is lowest at step 1,500](training-chart.png)
+
+**Stage 2: learn to answer**
+
+![Flow chart: pick 32 practice lines, predict the answers, compare, adjust, and test every 250 steps until 6,000 steps are done](training-loop-answers.png)
+
+</details>
+
+## What happens when you ask a question
+
+1. **Topic check.** If the question has none of the known topic words, you get a fixed reply.
+2. **Prediction.** The model writes the answer one word piece at a time. It always takes the most likely next piece.
+3. **Stop.** It stops when the answer is complete, or at 300 characters.
+
+It does not search a document or a list of answers.
+
+## Results
+
+| Test | Right |
+| --- | --- |
+| Check questions, in wordings it had not practised | 194 of 203 (96%) |
+| Hidden final test, asked once | 36 of 50 (72%), and 1 partly right |
+| Browser version gives the same answers as the original program | 257 of 257 |
+
+The final test was marked against the approved answers. It covers three of the eight topics: customer due diligence, enhanced due diligence and politically exposed persons. The 72% is the fairer figure for questions asked in your own words.
+
+## Limitations
+
+- **It is very small.** It has 5.3 million parameters. Large chat models have many billions. It was built for learning and practice.
+- **It only covers UK AML.** It learned 203 approved answers about eight duties, and it cannot work out new ones.
+- **It can be wrong and still sound right.** Its most common mistake is to give the answer to a similar question.
+- **It often cannot tell when it does not know.** The topic check looks at words, not meaning.
+- **It has no memory.** Each question is answered by itself, without the earlier chat.
+- **It works with short text only.** A question can have up to 200 characters and an answer up to 300.
+- **It does not follow changes in the law.** Its answers are based on text from December 2026.
+- **It does not show its sources.** Always check the official guidance.
 
 ## Files
 
@@ -46,12 +96,10 @@ This diagram shows how stage 2 ran. It works like stage 1, but with approved que
 | --- | --- |
 | `index.html` | The chat page |
 | `ukaml.js` | Runs the model in the browser |
-| `model.bin`, `model.json` | The model's learned numbers (21 MB) and where each table starts |
-| `word-pieces.json` | The model's 2,000 word pieces |
-| `topic-words.json` | The words the topic check looks for |
-| `training-chart.png`, `training-loop.png`, `training-loop-answers.png` | The pictures on this page |
-| `training-overview.png` | The whole training part in one picture. The step numbers belong to the author's own guide |
+| `model.bin`, `model.json` | The model's parameters, and where each table starts |
+| `word-pieces.json` | The 2,000 word pieces |
+| `topic-words.json` | The words for the topic check |
 
 ## Sources and licence
 
-Built from documents on [legislation.gov.uk](https://www.legislation.gov.uk/) and [GOV.UK](https://www.gov.uk/) (HMRC), used under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/), from [legislation.gov.uk](https://www.legislation.gov.uk/) and [GOV.UK](https://www.gov.uk/). The design was guided by [nanoGPT](https://github.com/karpathy/nanoGPT) by Andrej Karpathy (MIT licence), and the code was written for this project.
