@@ -1,0 +1,32 @@
+Model: 5,316,608 parameters. Device: cuda. Practice lines learned: 1447, held back (P8): 203.
+step 250: learned 0.131, held back 0.158 (best), 1.2 min
+step 500: learned 0.018, held back 0.057 (best), 2.4 min
+step 750: learned 0.006, held back 0.050 (best), 3.6 min
+step 1000: learned 0.003, held back 0.054, 4.7 min
+step 1250: learned 0.002, held back 0.049 (best), 5.9 min
+step 1500: learned 0.001, held back 0.050, 7.1 min
+step 1750: learned 0.002, held back 0.053, 8.3 min
+step 2000: learned 0.000, held back 0.045 (best), 9.5 min
+step 2250: learned 0.000, held back 0.049, 10.7 min
+step 2500: learned 0.000, held back 0.048, 11.9 min
+step 2750: learned 0.000, held back 0.051, 13.0 min
+step 3000: learned 0.000, held back 0.051, 14.2 min
+step 3250: learned 0.000, held back 0.045 (best), 15.4 min
+step 3500: learned 0.000, held back 0.055, 16.6 min
+step 3750: learned 0.000, held back 0.053, 17.7 min
+step 4000: learned 0.000, held back 0.043 (best), 18.9 min
+step 4250: learned 0.000, held back 0.047, 20.1 min
+step 4500: learned 0.000, held back 0.045, 21.3 min
+step 4750: learned 0.000, held back 0.046, 22.5 min
+step 5000: learned 0.000, held back 0.041 (best), 23.6 min
+step 5250: learned 0.000, held back 0.046, 24.8 min
+step 5500: learned 0.000, held back 0.046, 26.0 min
+step 5750: learned 0.000, held back 0.048, 27.2 min
+step 6000: learned 0.000, held back 0.048, 28.3 min
+Stopped: step limit reached. Best held-back loss 0.041 at step 5000.
+Q: What is customer due diligence?
+A: Customer due diligence, or CDD, is the set of checks a firm must do on its customers and, where applicable, their beneficial owners. It is sometimes called know your customer.
+Q: What is tipping off?
+A: Tipping off is the criminal offence of disclosing that an internal or external suspicion report has been made, where the disclosure is likely to prejudice an investigation.
+Q: How long must customer due diligence records be kept?
+A: At least five years from when the firm knows, or has reasonable grounds to believe, that the business relationship has ended or the occasional transaction is complete.

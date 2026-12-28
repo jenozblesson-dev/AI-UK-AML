@@ -1,0 +1,8 @@
+{
+  "round_model": 2,
+  "questions": 50,
+  "run": "2026-12-27 10:42",
+  "build_finished": "27 Dec 2026 10:16 (build finished); run chosen 10:40",
+  "question_file_name": "final-set-v1.csv",
+  "marked_by": "in the mark column of final-set-v1-marked.csv (not the program)"
+}

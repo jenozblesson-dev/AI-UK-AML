@@ -1,0 +1,34 @@
+CODE, NUM, DUTY, SLUG = "RK", 7, "Record keeping", "record-keeping"
+M = "Money Laundering Regulations 2017, regulation "
+H = "HMRC guidance AMLG11700, section 17"
+NOTES = [
+ "**RK-08, the 10-year limit,** comes from regulation 40(4) and covers only records of transactions within a business relationship. HMRC's page does not mention it, so please check it with care.",
+ "**RK-22 and RK-23 are about records of policies,** and RK-24 about answering the police. Remove them if you want this duty to cover only customer and transaction records.",
+ "**24 pairs.** Training records are in duty 8 (TRN-13 and TRN-14), so they are not repeated here.",
+]
+P = [
+("Why must a firm keep anti-money laundering records?","As evidence of the work it has done to comply with the Regulations, and for use as evidence in any investigation by HMRC.",H,"evidence; investigation"),
+("What records must a firm keep under regulation 40?","A copy of the documents and information obtained for customer due diligence, and enough supporting records of each transaction to allow the transaction to be reconstructed.",M+"40(2)","customer due diligence; reconstructed"),
+("Must a firm keep records from enhanced and simplified due diligence?","Yes. Copies of the documents and information obtained to satisfy due diligence requirements, including EDD and SDD, must be kept.",H,"Yes; EDD; SDD"),
+("What transaction records must a firm keep?","Sufficient supporting records, either original documents or copies, of any transaction that is subject to customer due diligence or ongoing monitoring.",M+"40(2)(b)","original documents or copies; ongoing monitoring"),
+("How long must customer due diligence records be kept?","At least five years from when the firm knows, or has reasonable grounds to believe, that the business relationship has ended or the occasional transaction is complete.",M+"40(3)","five years; ended; complete"),
+("When does the five-year record period start for an occasional transaction?","On the date the firm knows, or has reasonable grounds to believe, that the occasional transaction is complete.",M+"40(3)(a)","occasional transaction is complete"),
+("When does the five-year record period start for a business relationship?","On the date the firm knows, or has reasonable grounds to believe, that the business relationship has come to an end.",M+"40(3)(b)","come to an end"),
+("Is there a longest period a firm must keep transaction records?","Yes. A firm does not have to keep records of transactions within a business relationship for more than 10 years.",M+"40(4)","Yes; 10 years"),
+("What must a firm do with personal data when the record period ends?","It must delete personal data obtained for the Regulations, unless a law or court proceedings require it to be kept, the person has consented, or it is needed for legal proceedings.",M+"40(5)","delete; consented"),
+("When may a firm keep personal data after the record period ends?","When a law or court proceedings require it, when the data subject has consented, or when the firm has reasonable grounds to believe it is needed for legal proceedings.",M+"40(5)","court proceedings; consented; legal proceedings"),
+("What counts as a copy of a document for record keeping?","A copy of the original document that would be admissible as evidence of the original document in court proceedings.",M+"40(9)(b)","admissible; court"),
+("Who is responsible if a third party keeps a firm's records?","The firm is. It is ultimately the firm's responsibility to meet its record keeping obligations, so it must make sure the third party keeps the records properly.",H,"the firm's responsibility"),
+("Must a firm that another firm relies on keep due diligence records?","Yes. A firm that is relied on for customer due diligence must keep the due diligence and transaction records for the same period.",M+"40(6)","Yes; same period"),
+("What must a relied-on firm do when asked for due diligence information?","If asked within the record period, it must immediately make available what it knows about the customer and beneficial owner, and forward copies of identification and verification documents.",M+"40(7)","immediately; copies"),
+("Does a group of companies need to hold customer identity documents twice?","No. If documents are held in one part of a group they need not be held again in another, but they must be accessible to the nominated officer, the compliance officer and HMRC.",H,"No; accessible"),
+("What if a firm keeps its records outside the UK?","The UK business must make sure the records meet UK requirements and are readily available when HMRC asks for them.",H,"UK requirements; readily available"),
+("What should a firm watch for with records during a merger or a system change?","It must keep meeting its record keeping obligations when changing computer systems or storage, and be able to retrieve records without undue delay.",H,"computer systems; without undue delay"),
+("What other records must a firm keep besides due diligence and transactions?","Its risk assessment, its policies, controls and procedures and changes to them, actions under internal and external reporting, and the measures taken for training.",H,"risk assessment; policies; training"),
+("How long should records of suspicious activity reports be kept?","Records of all internal and external reports should be kept for at least five years from the date the report was made.",H,"five years; date the report was made"),
+("What should be kept when the nominated officer considers a case but does not report it?","A record of the other material that was considered when the nominated officer looked at possible money laundering but did not make a report to the National Crime Agency.",H,"material; considered"),
+("What records of compliance monitoring should a firm keep?","Reports by the nominated officer or compliance officer to senior management, and records of how those reports were considered and any action taken.",H,"senior management; action taken"),
+("What records must a firm keep about its anti-money laundering policies?","A written record of its policies, controls and procedures, any changes made after a review, and the steps taken to communicate them within the business.",M+"19(1)(c)","written record; changes; communicate"),
+("How long should records of changes to a firm's policies be kept?","HMRC says records of any changes to the policies, controls and procedures should be kept for five years.","HMRC guidance AMLG1900, section 9.1","five years; changes"),
+("Must a firm be able to tell the police whether someone was a customer?","Yes. A firm must have systems to respond fully and rapidly to enquiries from police and accredited financial investigators about any business relationship in the past five years.",M+"21(8) and (9)","Yes; fully and rapidly; five years"),
+]

@@ -1,0 +1,242 @@
+Skip to main content 
+ Skip to navigation 
+ legislation.gov.uk 
+ https://www.nationalarchives.gov.uk Cymraeg 
+ Home 
+ Explore our collections 
+ Research tools 
+ Help and guidance 
+ What's new 
+ About us 
+ Search Legislation 
+ Search Legislation
+ Title: (or keywords in the title) 
+ Year: 
+ Number: 
+ Type: All UK Legislation (excluding originating from the EU) -------------------------------------------- All Legislation (including originating from EU) -------------------------------------------- All Legislation originating from the EU that is amended by the UK -------------------------------------------- All Primary Legislation UK Public General Acts UK Local Acts UK Private and Personal Acts Acts of the Scottish Parliament Acts of Senedd Cymru Acts of the National Assembly for Wales Measures of the National Assembly for Wales Church Measures Acts of the Northern Ireland Assembly Acts of the Old Scottish Parliament Acts of the English Parliament Acts of the Old Irish Parliament Acts of the Parliament of Great Britain Local Acts of the Parliament of Great Britain Private and Personal Acts of the Parliament of Great Britain Northern Ireland Orders in Council Measures of the Northern Ireland Assembly Acts of the Northern Ireland Parliament -------------------------------------------- All Secondary Legislation UK Statutory Instruments Welsh Statutory Instruments Scottish Statutory Instruments Northern Ireland Statutory Rules Church Instruments UK Ministerial Directions UK Ministerial Orders UK Statutory Rules and Orders Northern Ireland Statutory Rules and Orders -------------------------------------------- All Legislation originating from the EU Regulations originating from the EU Regulations originating from the EU that are amended by the UK Decisions originating from the EU Decisions originating from the EU that are amended by the UK Directives originating from the EU European Union Treaties -------------------------------------------- All Draft Legislation UK Draft Statutory Instruments Scottish Draft Statutory Instruments Northern Ireland Draft Statutory Rules -------------------------------------------- All Impact Assessments UK Impact Assessments 
+ Search 
+ Advanced Search 
+ The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+ You are here:
+ UK Statutory Instruments 
+ 2017 No. 692 
+ PART 3 
+ CHAPTER 1 
+ Regulation 27
+ Table of Contents 
+ Content 
+ Explanatory Memorandum 
+ Impact Assessments 
+ More Resources 
+ Previous:
+ Provision 
+ Next:
+ Provision 
+ Plain View 
+ Print Options 
+ What Version
+ Latest available (Revised) 
+ Original (As made) 
+ Advanced Features
+ Show Geographical Extent (e.g. E ngland, W ales, S cotland and N orthern I reland) 
+ Show Timeline of Changes 
+ Opening Options
+ Open whole Instrument 
+ Open Instrument without Schedules 
+ Open Schedules only 
+ More Resources
+ Original: King's Printer Version 
+ View more 
+ Changes over time for: Section 27
+ Alternative versions:
+ 26/06/2017 - Amendment 
+ 10/01/2020 - Amendment 
+ 01/09/2023 - Amendment 
+ 30/06/2026 - Amendment 
+ Changes to legislation:
+ The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, Section 27 is up to date with all changes known to be in force on or before 26 December 2026. There are changes that may be brought into force at a future date. Changes that have been made appear in the content and are referenced with annotations. 
+ Changes to Legislation
+ Revised legislation carried on this site may not be fully up to date. Changes and effects are recorded by our editorial team in lists which can be found in the ‘Changes to Legislation’ area. Where those effects have yet to be applied to the text of the legislation by the editorial team they are also listed alongside the legislation in the affected provisions. Use the ‘more’ link to open the changes and effects relevant to the provision you are viewing.
+ View outstanding changes
+ Changes and effects yet to be applied to Regulation 27:
+ Sch. 6 para. 7(ga) inserted by S.I. 2026/621 reg. 36(b) 
+ reg. 34A inserted by S.I. 2026/621 reg. 20 
+ Changes and effects yet to be applied to the whole Instrument associated Parts and Chapters:
+ Whole provisions yet to be inserted into this Instrument (including any effects on those provisions):
+ Sch. 6 para. 7(ga) inserted by S.I. 2026/621 reg. 36(b) 
+ reg. 34A inserted by S.I. 2026/621 reg. 20 
+ Customer due diligence U.K. 
+ This section has no associated Explanatory Memorandum 
+ 27. —(1) A relevant person must apply customer due diligence measures if the person—
+ (a) establishes a business relationship; 
+ (b) carries out an occasional transaction that amounts to a transfer of funds within the meaning of Article 3.9 of the funds transfer regulation exceeding [ F1 £800 ] ; 
+ (c) suspects money laundering or terrorist financing; or 
+ (d) doubts the veracity or adequacy of documents or information previously obtained for the purposes of identification or verification. 
+ (2) A relevant person who is not [ F2 a letting agent, ] a high value dealer, [ F3 an art market participant, a cryptoasset exchange provider of the kind referred to in paragraph (7D) ] [ F4 or (7E), a custodian wallet provider of the kind referred to in paragraph (7E) ] or a casino must also apply customer due diligence measures if the person carries out an occasional transaction that amounts to [ F5 £12,000 ] or more, whether the transaction is executed in a single operation or in several operations which appear to be linked.
+ (3) A high value dealer must also apply customer due diligence measures if that dealer carries out an occasional transaction in cash that amounts to [ F6 £10,000 ] or more, whether the transaction is executed in a single operation or in several operations which appear to be linked.
+ (4) A transaction does not cease to be a “ transaction in cash ” for the purposes of paragraph (3) if cash is paid by or on behalf of a party to the transaction—
+ (a) to a person other than the other party to the transaction for the benefit of the other party, or 
+ (b) into a bank account for the benefit of the other party to the transaction. 
+ (5) A casino must also apply customer due diligence measures in relation to any transaction within paragraph (6) that amounts to [ F7 £2,000 ] or more, whether the transaction is executed in a single operation or in several operations which appear to be linked.
+ (6) A transaction is within this paragraph if it consists of—
+ (a) the wagering of a stake, including— 
+ (i) the purchase from, or exchange with, the casino of tokens for use in gambling at the casino; 
+ (ii) payment for use of gaming machines (within the meaning of section 235 of the Gambling Act 2005 M1 ); and 
+ (iii) the deposit of funds required to take part in remote gambling; or 
+ (b) the collection of winnings, including the withdrawal of funds deposited to take part in remote gambling (within the meaning of section 4 of the Gambling Act 2005) or winnings arising from the staking of such funds. 
+ (7) In determining whether a transaction amounts to [ F8 £2,000 ] or more for the purposes of paragraph (5), no account is to be taken of winnings from a previous transaction which had not been collected from the casino, gaming machine or remote gambling, but are being re-used in the transaction in question.
+ [ F9 (7A) A letting agent must also apply customer due diligence measures in relation to any [ F10 occasional ] transaction which consists of the conclusion of an agreement for the letting of land (within the meaning given in regulation 13(7))— 
+ (i) for a term of a month or more, and 
+ (ii) at a rent which during at least part of the term is, or is equivalent to, a monthly rent of [ F11 £10,000 ] or more. 
+ (7B) The letting agent must apply customer due diligence measures under paragraph (7A) in relation to both the person by whom the land is being let, and the person who is renting the land. 
+ (7C) An art market participant must also apply customer due diligence measures— 
+ (a) in relation to any trade in a work of art (within the meaning given in regulation 14), when the firm or sole practitioner carries out, or acts in respect of, any such [ F12 occasional ] transaction, [ F13 whether executed in a single operation or in several operations which appear to be linked, ] whose value amounts to [ F14 £10,000 ] or more; 
+ (b) in relation to the storage of a work of art (within the meaning given in regulation 14), when it is the operator of a freeport and the value of the works of art so stored for a person, or series of linked persons, amounts to [ F15 £10,000 ] or more. 
+ (7D) A cryptoasset exchange provider of the kind who operates a machine which utilises automated processes to exchange cryptoassets for money, or money for cryptoassets, must also apply customer due diligence measures in relation to any such transaction carried out using that machine (and for the purposes of this paragraph “money” and “cryptoasset” have the same meanings as they have in regulation 14A(1)). ] 
+ [ F16 (7E) Without prejudice to paragraph (7D), a cryptoasset exchange provider and a custodian wallet provider must also apply customer due diligence measures in relation to a cryptoasset transfer which is equal to or exceeds the equivalent in cryptoassets of [ F17 £800 ] in value (taken together with any other cryptoasset transfer which appears to be linked). ] 
+ (8) A relevant person must also apply customer due diligence measures—
+ [ F18 (za) when the relevant person has any legal duty in the course of the calendar year to contact an existing customer for the purpose of reviewing any information which— 
+ (i) is relevant to the relevant person’s risk assessment for that customer, and 
+ (ii) relates to the beneficial ownership of the customer, including information which enables the relevant person to understand the ownership or control structure of a legal person, trust, foundation or similar arrangement who is the beneficial owner of the customer; 
+ (zb) when the relevant person has to contact an existing customer in order to fulfil any duty under the International Tax Compliance Regulations 2015 M2 ; ] 
+ (a) at other appropriate times to existing customers on a risk based approach; 
+ (b) when the relevant person becomes aware that the circumstances of an existing customer relevant to its risk assessment for that customer have changed. 
+ (9) For the purposes of paragraph (8), in determining when it is appropriate to take customer due diligence measures in relation to existing customers, a relevant person must take into account, among other things—
+ (a) any indication that the identity of the customer, or of the customer's beneficial owner, has changed; 
+ (b) any transactions which are not reasonably consistent with the relevant person's knowledge of the customer; 
+ (c) any change in the purpose or intended nature of the relevant person's relationship with the customer; 
+ (d) any other matter which might affect the relevant person's assessment of the money laundering or terrorist financing risk in relation to the customer. 
+ [ F19 (10) In this regulation, “cryptoasset” and “cryptoasset transfer” have the meanings given by regulation 64B (cryptoasset transfers: interpretation). ] 
+ Textual Amendments
+ F1 Sum in reg. 27(1)(b) substituted (30.6.2026) by The Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (S.I. 2026/621) , regs. 1(2) , 14(a) 
+ F2 Words in reg. 27(2) inserted (10.1.2020) by The Money Laundering and Terrorist Financing (Amendment) Regulations 2019 (S.I. 2019/1511) , regs. 1(2) , 5(1)(a)(i) 
+ F3 Words in reg. 27(2) inserted (10.1.2020) by The Money Laundering and Terrorist Financing (Amendment) Regulations 2019 (S.I. 2019/1511) , regs. 1(2) , 5(1)(a)(ii) 
+ F4 Words in reg. 27(2) inserted (1.9.2023) by The Money Laundering and Terrorist Financing (Amendment) (No. 2) Regulations 2022 (S.I. 2022/860) , regs. 1(3) , 5(3)(a) 
+ F5 Sum in reg. 27(2) substituted (30.6.2026) by The Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (S.I. 2026/621) , regs. 1(2) , 14(b) 
+ F6 Sum in reg. 27(3) substituted (30.6.2026) by The Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (S.I. 2026/621) , regs. 1(2) , 14(c) 
+ F7 Sum in reg. 27(5) substituted (30.6.2026) by The Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (S.I. 2026/621) , regs. 1(2) , 14(d) 
+ F8 Sum in reg. 27(7) substituted (30.6.2026) by The Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (S.I. 2026/621) , regs. 1(2) , 14(e) 
+ F9 Reg. 27(7A)-(7D) inserted (10.1.2020) by The Money Laundering and Terrorist Financing (Amendment) Regulations 2019 (S.I. 2019/1511) , regs. 1(2) , 5(1)(b) 
+ F10 Word in reg. 27(7A) inserted (30.6.2026) by The Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (S.I. 2026/621) , regs. 1(2) , 14(f)(i) 
+ F11 Sum in reg. 27(7A)(ii) substituted (30.6.2026) by The Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (S.I. 2026/621) , regs. 1(2) , 14(f)(ii) 
+ F12 Word in reg. 27(7C)(a) inserted (30.6.2026) by The Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (S.I. 2026/621) , regs. 1(2) , 14(g)(i) 
+ F13 Words in reg. 27(7C)(a) substituted (30.6.2026) by The Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (S.I. 2026/621) , regs. 1(2) , 14(g)(ii) 
+ F14 Sum in reg. 27(7C)(a) substituted (30.6.2026) by The Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (S.I. 2026/621) , regs. 1(2) , 14(g)(iii) 
+ F15 Sum in reg. 27(7C)(b) substituted (30.6.2026) by The Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (S.I. 2026/621) , regs. 1(2) , 14(h) 
+ F16 Reg. 27(7E) inserted (1.9.2023) by The Money Laundering and Terrorist Financing (Amendment) (No. 2) Regulations 2022 (S.I. 2022/860) , regs. 1(3) , 5(3)(b) 
+ F17 Sum in reg. 27(7E) substituted (30.6.2026) by The Money Laundering and Terrorist Financing (Amendment) Regulations 2026 (S.I. 2026/621) , regs. 1(2) , 14(i) 
+ F18 Reg. 27(8)(za)(zb) inserted (10.1.2020) by The Money Laundering and Terrorist Financing (Amendment) Regulations 2019 (S.I. 2019/1511) , regs. 1(2) , 5(1)(c) 
+ F19 Reg. 27(10) inserted (1.9.2023) by The Money Laundering and Terrorist Financing (Amendment) (No. 2) Regulations 2022 (S.I. 2022/860) , regs. 1(3) , 5(3)(c) 
+ Marginal Citations
+ M1 2005 c.19 . 
+ M2 S.I. 2015/878 , amended by S.I. 2017/598 . 
+ Previous:
+ Provision 
+ Next:
+ Provision 
+ Back to top 
+ Options/Help
+ Print Options
+ Print The Whole
+ Instrument
+ PDF The Whole
+ Instrument 
+ Web page The Whole
+ Instrument 
+ Print The Whole
+ Part
+ PDF The Whole
+ Part
+ Web page The Whole
+ Part
+ Print The Whole
+ Chapter
+ PDF The Whole
+ Chapter
+ Web page The Whole
+ Chapter
+ Print This
+ Section
+ only
+ PDF This
+ Section
+ only
+ Web page This
+ Section
+ only
+ You have chosen to open
+ The Whole
+ Instrument
+ The Whole
+ Instrument you have selected contains over
+ 200 provisions and might take some time to download. You
+ may also experience some issues with your browser, such as an alert box that a script is taking a
+ long time to run.
+ Would you like to continue?
+ Continue to open 
+ You have chosen to open
+ The Whole
+ Instrument as a PDF
+ The Whole
+ Instrument you have selected contains over
+ 200 provisions and might take some time to download.
+ Would you like to continue?
+ Continue to open 
+ You have chosen to open the Whole Instrument
+ The Whole Instrument you have selected contains over 200 provisions and might take some time to download. You may also experience some issues with your browser, such as an alert box that a script is taking a long time to run.
+ Would you like to continue?
+ Continue to open 
+ Legislation is available in different versions:
+ Latest Available (revised): The latest available updated version of the legislation incorporating changes made by subsequent legislation and applied by our editorial team. Changes we have not yet applied to the text, can be found in the ‘Changes to Legislation’ area.
+ Original (As Enacted or Made): The original version of the legislation as it stood when it was enacted or made. No changes have been applied to the text.
+ See additional information alongside the content
+ Geographical Extent:
+ Indicates the geographical area that this provision applies to. For further information see ‘Frequently Asked Questions’.
+ Show Timeline of Changes:
+ See how this legislation has or could change over time. Turning this feature on will show extra navigation options to go to these specific points in time. Return to the latest available version by using the controls above in the What Version box.
+ Opening Options
+ Different options to open legislation in order to view more content on screen at once
+ Explanatory Memorandum
+ Explanatory Memorandum sets out a brief statement of the purpose of a Statutory Instrument and provides information about its policy objective and policy implications. They aim to make the Statutory Instrument accessible to readers who are not legally qualified and accompany any Statutory Instrument or Draft Statutory Instrument laid before Parliament from June 2004 onwards.
+ More Resources
+ Access essential accompanying documents and information for this legislation item from this tab. Dependent on the legislation item being viewed this may include:
+ the original print PDF of the as enacted version that was used for the print copy
+ lists of changes made by and/or affecting this legislation item
+ confers power and blanket amendment details
+ all formats of all associated documents
+ correction slips
+ links to related legislation and further information resources
+ Impact Assessments
+ Impact Assessments generally accompany all UK Government interventions of a regulatory nature that affect the private sector, civil society organisations and public services. They apply regardless of whether the regulation originates from a domestic or international source and can accompany primary (Acts etc) and secondary legislation (SIs). An Impact Assessment allows those with an interest in the policy area to understand:
+ Why the government is proposing to intervene;
+ The main options the government is considering, and which one is preferred;
+ How and to what extent new policies may impact on them; and,
+ The estimated costs and benefits of proposed measures.
+ Timeline of Changes
+ This timeline shows the different points in time where a change occurred. The dates will coincide with the earliest date on which the change (e.g an insertion, a repeal or a substitution) that was applied came into force. The first date in the timeline will usually be the earliest date when the provision came into force. In some cases the first date is 01/02/1991 (or for Northern Ireland legislation 01/01/2006). This date is our basedate. No versions before this date are available. For further information see the Editorial Practice Guide and Glossary under Help.
+ More Resources
+ Use this menu to access essential accompanying documents and information for this legislation item. Dependent on the legislation item being viewed this may include:
+ the original print PDF of the as made version that was used for the print copy
+ correction slips
+ Click 'View More' or select 'More Resources' tab for additional information including:
+ lists of changes made by and/or affecting this legislation item
+ confers power and blanket amendment details
+ all formats of all associated documents
+ links to related legislation and further information resources
+ The data on this page is available in the alternative data formats listed: HTML5 alternative version 
+ HTML snippet alternative version 
+ PDF alternative version 
+ XML alternative version 
+ Akoma Ntoso alternative version 
+ HTML RDFa alternative version 
+ RDF/XML alternative version 
+ Help 
+ About us 
+ Site map 
+ Accessibility 
+ Contact us 
+ Privacy notice 
+ Cookies 
+ Fair use policy 
+ All content is available under the Open Government Licence v3.0 except where otherwise stated . This site additionally contains content derived from EUR-Lex, reused under the terms of the Commission Decision 2011/833/EU on the reuse of documents from the EU institutions. For more information see the EUR-Lex public statement on re-use . 
+ © Crown and database right

@@ -1,0 +1,225 @@
+Skip to main content 
+ Skip to navigation 
+ legislation.gov.uk 
+ https://www.nationalarchives.gov.uk Cymraeg 
+ Home 
+ Explore our collections 
+ Research tools 
+ Help and guidance 
+ What's new 
+ About us 
+ Search Legislation 
+ Search Legislation
+ Title: (or keywords in the title) 
+ Year: 
+ Number: 
+ Type: All UK Legislation (excluding originating from the EU) -------------------------------------------- All Legislation (including originating from EU) -------------------------------------------- All Legislation originating from the EU that is amended by the UK -------------------------------------------- All Primary Legislation UK Public General Acts UK Local Acts UK Private and Personal Acts Acts of the Scottish Parliament Acts of Senedd Cymru Acts of the National Assembly for Wales Measures of the National Assembly for Wales Church Measures Acts of the Northern Ireland Assembly Acts of the Old Scottish Parliament Acts of the English Parliament Acts of the Old Irish Parliament Acts of the Parliament of Great Britain Local Acts of the Parliament of Great Britain Private and Personal Acts of the Parliament of Great Britain Northern Ireland Orders in Council Measures of the Northern Ireland Assembly Acts of the Northern Ireland Parliament -------------------------------------------- All Secondary Legislation UK Statutory Instruments Welsh Statutory Instruments Scottish Statutory Instruments Northern Ireland Statutory Rules Church Instruments UK Ministerial Directions UK Ministerial Orders UK Statutory Rules and Orders Northern Ireland Statutory Rules and Orders -------------------------------------------- All Legislation originating from the EU Regulations originating from the EU Regulations originating from the EU that are amended by the UK Decisions originating from the EU Decisions originating from the EU that are amended by the UK Directives originating from the EU European Union Treaties -------------------------------------------- All Draft Legislation UK Draft Statutory Instruments Scottish Draft Statutory Instruments Northern Ireland Draft Statutory Rules -------------------------------------------- All Impact Assessments UK Impact Assessments 
+ Search 
+ Advanced Search 
+ The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+ You are here:
+ UK Statutory Instruments 
+ 2017 No. 692 
+ PART 2 
+ CHAPTER 2 
+ Regulation 21
+ Table of Contents 
+ Content 
+ Explanatory Memorandum 
+ Impact Assessments 
+ More Resources 
+ Previous:
+ Provision 
+ Next:
+ Provision 
+ Plain View 
+ Print Options 
+ What Version
+ Latest available (Revised) 
+ Original (As made) 
+ Advanced Features
+ Show Geographical Extent (e.g. E ngland, W ales, S cotland and N orthern I reland) 
+ Show Timeline of Changes 
+ Opening Options
+ Open whole Instrument 
+ Open Instrument without Schedules 
+ Open Schedules only 
+ More Resources
+ Original: King's Printer Version 
+ View more 
+ Changes over time for: Section 21
+ Alternative versions:
+ 26/06/2017 - Amendment 
+ 01/09/2022 - Amendment 
+ Changes to legislation:
+ The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, Section 21 is up to date with all changes known to be in force on or before 24 December 2026. There are changes that may be brought into force at a future date. Changes that have been made appear in the content and are referenced with annotations. 
+ Changes to Legislation
+ Revised legislation carried on this site may not be fully up to date. Changes and effects are recorded by our editorial team in lists which can be found in the ‘Changes to Legislation’ area. Where those effects have yet to be applied to the text of the legislation by the editorial team they are also listed alongside the legislation in the affected provisions. Use the ‘more’ link to open the changes and effects relevant to the provision you are viewing.
+ View outstanding changes
+ Changes and effects yet to be applied to Regulation 21:
+ Sch. 6 para. 7(ga) inserted by S.I. 2026/621 reg. 36(b) 
+ reg. 34A inserted by S.I. 2026/621 reg. 20 
+ Changes and effects yet to be applied to the whole Instrument associated Parts and Chapters:
+ Whole provisions yet to be inserted into this Instrument (including any effects on those provisions):
+ Sch. 6 para. 7(ga) inserted by S.I. 2026/621 reg. 36(b) 
+ reg. 34A inserted by S.I. 2026/621 reg. 20 
+ Internal controls U.K. 
+ This section has no associated Explanatory Memorandum 
+ 21. —(1) Where appropriate with regard to the size and nature of its business, a relevant person must—
+ (a) appoint one individual who is a member of the board of directors (or if there is no board, of its equivalent management body) or of its senior management as the officer responsible for the relevant person's compliance with these Regulations; 
+ (b) carry out screening of relevant employees appointed by the relevant person, both before the appointment is made and during the course of the appointment; 
+ (c) establish an independent audit function with the responsibility— 
+ (i) to examine and evaluate the adequacy and effectiveness of the policies, controls and procedures adopted by the relevant person to comply with the requirements of these Regulations; 
+ (ii) to make recommendations in relation to those policies, controls and procedures; and 
+ (iii) to monitor the relevant person's compliance with those recommendations. 
+ (2) For the purposes of paragraph (1)(b)—
+ (a) “ screening ” means an assessment of— 
+ (i) the skills, knowledge and expertise of the individual to carry out their functions effectively; 
+ (ii) the conduct and integrity of the individual; 
+ (b) a relevant employee is an employee whose work is— 
+ (i) relevant to the relevant person's compliance with any requirement in these Regulations, or 
+ (ii) otherwise capable of contributing to the— 
+ (aa) identification or mitigation of the risks of [ F1 money laundering, terrorist financing and proliferation financing ] to which the relevant person's business is subject, or 
+ (bb) prevention or detection of [ F2 money laundering, terrorist financing and proliferation financing ] in relation to the relevant person's business. 
+ (3) An individual in the relevant person's firm must be appointed as a nominated officer.
+ (4) A relevant person must, within 14 days of the appointment, inform its supervisory authority of—
+ (a) the identity of the individual first appointed under paragraph (1)(a); 
+ (b) the identity of the individual first appointed under paragraph (3); and 
+ (c) of any subsequent appointment to either of those positions. 
+ (5) Where a disclosure is made to the nominated officer, that officer must consider it in the light of any relevant information which is available to the relevant person and determine whether it gives rise to knowledge or suspicion or reasonable grounds for knowledge or suspicion that a person is engaged in money laundering or terrorist financing.
+ (6) Paragraphs (1) and (3) do not apply where the relevant person is an individual who neither employs nor acts in association with any other person.
+ (7) A relevant person who is an electronic money issuer or a payment service provider must appoint an individual to monitor and manage compliance with, and the internal communication of, the policies, controls and procedures adopted by the relevant person under regulation 19(1) [ F3 or 19A(1) ] , and in particular to—
+ (a) identify any situations of higher risk of [ F4 money laundering, terrorist financing or proliferation financing ] ; 
+ (b) maintain a record of its policies, controls and procedures, risk assessment and risk management including the application of such policies and procedures; 
+ (c) apply measures to ensure that its policies, controls and procedures are taken into account in all relevant functions including in the development of new products, dealing with new customers and in changes to business activities; and 
+ (d) provide information to senior management about the operation and effectiveness of its policies, controls and procedures whenever appropriate and at least annually. 
+ (8) A relevant person must establish and maintain systems which enable it to respond fully and rapidly to enquiries from any person specified in paragraph (9) as to—
+ (a) whether it maintains, or has maintained during the previous five years, a business relationship with any person; and 
+ (b) the nature of that relationship. 
+ (9) The persons specified in this paragraph are—
+ (a) financial investigators accredited under section 3 of the Proceeds of Crime Act 2002 (accreditation and training) M1 ; 
+ (b) persons acting on behalf of the Scottish Ministers in their capacity as an enforcement authority under that Act; and 
+ (c) constables or equivalent officers of any law enforcement authority. 
+ (10) In determining what is appropriate with regard to the size and nature of its business, a relevant person—
+ (a) must take into account its risk assessment under regulation 18(1) [ F5 and 18A(1) ] ; and 
+ (b) may take into account any guidance which has been— 
+ (i) issued by the FCA; or 
+ (ii) issued by any other supervisory authority or appropriate body and approved by the Treasury. 
+ Textual Amendments
+ F1 Words in reg. 21(2)(b)(ii)(aa) substituted (1.9.2022) by The Money Laundering and Terrorist Financing (Amendment) (No. 2) Regulations 2022 (S.I. 2022/860) , regs. 1(5) , 6(7)(c) 
+ F2 Words in reg. 21(2)(b)(ii)(bb) substituted (1.9.2022) by The Money Laundering and Terrorist Financing (Amendment) (No. 2) Regulations 2022 (S.I. 2022/860) , regs. 1(5) , 6(7)(c) 
+ F3 Words in reg. 21(7) inserted (1.9.2022) by The Money Laundering and Terrorist Financing (Amendment) (No. 2) Regulations 2022 (S.I. 2022/860) , regs. 1(5) , 6(6)(a) 
+ F4 Words in reg. 21(7)(a) substituted (1.9.2022) by The Money Laundering and Terrorist Financing (Amendment) (No. 2) Regulations 2022 (S.I. 2022/860) , regs. 1(5) , 6(8)(a) 
+ F5 Words in reg. 21(10)(a) inserted (1.9.2022) by The Money Laundering and Terrorist Financing (Amendment) (No. 2) Regulations 2022 (S.I. 2022/860) , regs. 1(5) , 6(6)(b) 
+ Marginal Citations
+ M1 2002 c. 29 . Section 3 was amended by paragraph 111 of Schedule 8 to the Crime and Courts Act 2013 (c.22) , and by paragraph 120 of Schedule 8 and paragraph 1 of Schedule 14 to the Serious Crime Act 2007 (c.27) . 
+ Previous:
+ Provision 
+ Next:
+ Provision 
+ Back to top 
+ Options/Help
+ Print Options
+ Print The Whole
+ Instrument
+ PDF The Whole
+ Instrument 
+ Web page The Whole
+ Instrument 
+ Print The Whole
+ Part
+ PDF The Whole
+ Part
+ Web page The Whole
+ Part
+ Print The Whole
+ Chapter
+ PDF The Whole
+ Chapter
+ Web page The Whole
+ Chapter
+ Print This
+ Section
+ only
+ PDF This
+ Section
+ only
+ Web page This
+ Section
+ only
+ You have chosen to open
+ The Whole
+ Instrument
+ The Whole
+ Instrument you have selected contains over
+ 200 provisions and might take some time to download. You
+ may also experience some issues with your browser, such as an alert box that a script is taking a
+ long time to run.
+ Would you like to continue?
+ Continue to open 
+ You have chosen to open
+ The Whole
+ Instrument as a PDF
+ The Whole
+ Instrument you have selected contains over
+ 200 provisions and might take some time to download.
+ Would you like to continue?
+ Continue to open 
+ You have chosen to open the Whole Instrument
+ The Whole Instrument you have selected contains over 200 provisions and might take some time to download. You may also experience some issues with your browser, such as an alert box that a script is taking a long time to run.
+ Would you like to continue?
+ Continue to open 
+ Legislation is available in different versions:
+ Latest Available (revised): The latest available updated version of the legislation incorporating changes made by subsequent legislation and applied by our editorial team. Changes we have not yet applied to the text, can be found in the ‘Changes to Legislation’ area.
+ Original (As Enacted or Made): The original version of the legislation as it stood when it was enacted or made. No changes have been applied to the text.
+ See additional information alongside the content
+ Geographical Extent:
+ Indicates the geographical area that this provision applies to. For further information see ‘Frequently Asked Questions’.
+ Show Timeline of Changes:
+ See how this legislation has or could change over time. Turning this feature on will show extra navigation options to go to these specific points in time. Return to the latest available version by using the controls above in the What Version box.
+ Opening Options
+ Different options to open legislation in order to view more content on screen at once
+ Explanatory Memorandum
+ Explanatory Memorandum sets out a brief statement of the purpose of a Statutory Instrument and provides information about its policy objective and policy implications. They aim to make the Statutory Instrument accessible to readers who are not legally qualified and accompany any Statutory Instrument or Draft Statutory Instrument laid before Parliament from June 2004 onwards.
+ More Resources
+ Access essential accompanying documents and information for this legislation item from this tab. Dependent on the legislation item being viewed this may include:
+ the original print PDF of the as enacted version that was used for the print copy
+ lists of changes made by and/or affecting this legislation item
+ confers power and blanket amendment details
+ all formats of all associated documents
+ correction slips
+ links to related legislation and further information resources
+ Impact Assessments
+ Impact Assessments generally accompany all UK Government interventions of a regulatory nature that affect the private sector, civil society organisations and public services. They apply regardless of whether the regulation originates from a domestic or international source and can accompany primary (Acts etc) and secondary legislation (SIs). An Impact Assessment allows those with an interest in the policy area to understand:
+ Why the government is proposing to intervene;
+ The main options the government is considering, and which one is preferred;
+ How and to what extent new policies may impact on them; and,
+ The estimated costs and benefits of proposed measures.
+ Timeline of Changes
+ This timeline shows the different points in time where a change occurred. The dates will coincide with the earliest date on which the change (e.g an insertion, a repeal or a substitution) that was applied came into force. The first date in the timeline will usually be the earliest date when the provision came into force. In some cases the first date is 01/02/1991 (or for Northern Ireland legislation 01/01/2006). This date is our basedate. No versions before this date are available. For further information see the Editorial Practice Guide and Glossary under Help.
+ More Resources
+ Use this menu to access essential accompanying documents and information for this legislation item. Dependent on the legislation item being viewed this may include:
+ the original print PDF of the as made version that was used for the print copy
+ correction slips
+ Click 'View More' or select 'More Resources' tab for additional information including:
+ lists of changes made by and/or affecting this legislation item
+ confers power and blanket amendment details
+ all formats of all associated documents
+ links to related legislation and further information resources
+ The data on this page is available in the alternative data formats listed: HTML5 alternative version 
+ HTML snippet alternative version 
+ PDF alternative version 
+ XML alternative version 
+ Akoma Ntoso alternative version 
+ HTML RDFa alternative version 
+ RDF/XML alternative version 
+ Help 
+ About us 
+ Site map 
+ Accessibility 
+ Contact us 
+ Privacy notice 
+ Cookies 
+ Fair use policy 
+ All content is available under the Open Government Licence v3.0 except where otherwise stated . This site additionally contains content derived from EUR-Lex, reused under the terms of the Commission Decision 2011/833/EU on the reuse of documents from the EU institutions. For more information see the EUR-Lex public statement on re-use . 
+ © Crown and database right

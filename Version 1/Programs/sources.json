@@ -1,0 +1,114 @@
+{
+  "_about": "The only list of documents UK AML downloads (UK-DAT-01). 'answers' documents may support practice answers; 'reading only' documents are read in stage 1 but no answer comes from them (C5, C17). Licence and date checked on 26 December 2026.",
+  "credit_line": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "sources": [
+    {
+      "id": "S1",
+      "role": "answers",
+      "name": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "address": "https://www.legislation.gov.uk/uksi/2017/692",
+      "licence": "Open Government Licence v3.0",
+      "checked": "2026-12-26",
+      "kind": "page",
+      "url": "https://www.legislation.gov.uk/uksi/2017/692/data.htm"
+    },
+    {
+      "id": "S2",
+      "role": "answers",
+      "name": "Proceeds of Crime Act 2002, Part 7 (money laundering)",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "address": "https://www.legislation.gov.uk/ukpga/2002/29/part/7",
+      "licence": "Open Government Licence v3.0",
+      "checked": "2026-12-26",
+      "kind": "page",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/29/part/7/data.htm",
+      "retry_later": true,
+      "note": "On 26 and 27 Dec 2026 the site answered 'being prepared' for every request. Decision on 27 Dec: go on without it, and try again on each later run."
+    },
+    {
+      "id": "S3",
+      "role": "answers",
+      "name": "HMRC manual: Anti-money laundering guidance for supervised businesses, Part 1 (guidance for all sectors)",
+      "publisher": "HM Revenue and Customs (GOV.UK)",
+      "address": "https://www.gov.uk/hmrc-internal-manuals/anti-money-laundering-guidance-for-supervised-businesses",
+      "licence": "Open Government Licence v3.0",
+      "checked": "2026-12-26",
+      "kind": "gov_uk_manual",
+      "url": "https://www.gov.uk/api/content/hmrc-internal-manuals/anti-money-laundering-guidance-for-supervised-businesses",
+      "parts": [
+        "Part 1"
+      ]
+    },
+    {
+      "id": "S3-sectors",
+      "role": "reading only",
+      "name": "HMRC manual: Anti-money laundering guidance for supervised businesses, Parts 2 and 3 (sector pages, C17)",
+      "publisher": "HM Revenue and Customs (GOV.UK)",
+      "address": "https://www.gov.uk/hmrc-internal-manuals/anti-money-laundering-guidance-for-supervised-businesses",
+      "licence": "Open Government Licence v3.0",
+      "checked": "2026-12-26",
+      "kind": "gov_uk_manual",
+      "url": "https://www.gov.uk/api/content/hmrc-internal-manuals/anti-money-laundering-guidance-for-supervised-businesses",
+      "parts": [
+        "Part 2",
+        "Part 3"
+      ]
+    },
+    {
+      "id": "R1",
+      "role": "reading only",
+      "name": "Terrorism Act 2000, Part III",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "address": "https://www.legislation.gov.uk/ukpga/2000/11/part/III",
+      "licence": "Open Government Licence v3.0",
+      "checked": "2026-12-26",
+      "kind": "page",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/11/part/III/data.htm"
+    },
+    {
+      "id": "R2",
+      "role": "reading only",
+      "name": "Sanctions and Anti-Money Laundering Act 2018",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "address": "https://www.legislation.gov.uk/ukpga/2018/13",
+      "licence": "Open Government Licence v3.0",
+      "checked": "2026-12-26",
+      "kind": "page",
+      "url": "https://www.legislation.gov.uk/ukpga/2018/13/data.htm"
+    },
+    {
+      "id": "R3",
+      "role": "reading only",
+      "name": "Criminal Finances Act 2017",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "address": "https://www.legislation.gov.uk/ukpga/2017/22",
+      "licence": "Open Government Licence v3.0",
+      "checked": "2026-12-26",
+      "kind": "page",
+      "url": "https://www.legislation.gov.uk/ukpga/2017/22/data.htm"
+    },
+    {
+      "id": "R4",
+      "role": "reading only",
+      "name": "National risk assessment of money laundering and terrorist financing 2025",
+      "publisher": "HM Treasury and Home Office (GOV.UK)",
+      "address": "https://www.gov.uk/government/publications/national-risk-assessment-of-money-laundering-and-terrorist-financing-2025",
+      "licence": "Open Government Licence v3.0",
+      "checked": "2026-12-26",
+      "kind": "gov_uk_publication",
+      "url": "https://www.gov.uk/api/content/government/publications/national-risk-assessment-of-money-laundering-and-terrorist-financing-2025"
+    },
+    {
+      "id": "R5",
+      "role": "reading only",
+      "name": "OFSI: UK financial sanctions general guidance",
+      "publisher": "HM Treasury, Office of Financial Sanctions Implementation (GOV.UK)",
+      "address": "https://www.gov.uk/government/publications/financial-sanctions-general-guidance",
+      "licence": "Open Government Licence v3.0",
+      "checked": "2026-12-26",
+      "kind": "gov_uk_publication",
+      "url": "https://www.gov.uk/api/content/government/publications/financial-sanctions-general-guidance"
+    }
+  ]
+}

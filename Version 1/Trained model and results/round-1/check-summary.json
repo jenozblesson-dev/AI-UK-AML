@@ -1,0 +1,41 @@
+{
+  "round": 1,
+  "right": 190,
+  "total": 203,
+  "by_duty": {
+    "Customer due diligence": {
+      "right": 25,
+      "total": 26
+    },
+    "Enhanced due diligence": {
+      "right": 24,
+      "total": 25
+    },
+    "Politically exposed persons (PEPs)": {
+      "right": 21,
+      "total": 25
+    },
+    "Risk assessment": {
+      "right": 22,
+      "total": 25
+    },
+    "Ongoing monitoring": {
+      "right": 23,
+      "total": 25
+    },
+    "Suspicious activity reports": {
+      "right": 27,
+      "total": 28
+    },
+    "Record keeping": {
+      "right": 23,
+      "total": 24
+    },
+    "Training": {
+      "right": 25,
+      "total": 25
+    }
+  },
+  "fixed_replies": 0,
+  "slowest_seconds": 0.33
+}

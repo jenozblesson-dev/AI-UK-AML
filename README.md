@@ -100,6 +100,17 @@ The final test was marked against the approved answers. It covers three of the e
 | `word-pieces.json` | The 2,000 word pieces |
 | `topic-words.json` | The words for the topic check |
 
+The [Version 1](Version%201) folder shows how the model was built:
+
+| Folder | What is inside |
+| --- | --- |
+| [Source documents](Version%201/Source%20documents) | The legislation and guidance the model read, as plain text |
+| [Training questions](Version%201/Training%20questions) | The 203 approved question and answer pairs, the practice questions and the check questions |
+| [Programs](Version%201/Programs) | The Python programs for each step, with their tests |
+| [Trained model and results](Version%201/Trained%20model%20and%20results) | The training records, the marks and the final test |
+
+`word-pieces.json`, `topic-words.json` and `ukaml.js` are not repeated in that folder. To run the programs, copy the two `.json` files into `Version 1/Programs` and `ukaml.js` into `Version 1/Programs/page`.
+
 ## Sources and licence
 
 Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/), from [legislation.gov.uk](https://www.legislation.gov.uk/) and [GOV.UK](https://www.gov.uk/). The design was guided by [nanoGPT](https://github.com/karpathy/nanoGPT) by Andrej Karpathy (MIT licence), and the code was written for this project.

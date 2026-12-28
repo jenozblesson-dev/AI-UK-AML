@@ -1,0 +1,3 @@
+# Toolkits UK AML uses (specification section 9). PyTorch is installed with graphics card support, see the laptop steps.
+torch
+pypdf

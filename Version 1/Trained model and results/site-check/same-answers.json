@@ -1,0 +1,2321 @@
+{
+ "same": 257,
+ "total": 257,
+ "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+ "load_seconds": 0.086,
+ "rows": [
+  {
+   "set": "check",
+   "id": "CDD-01",
+   "question": "What is customer due diligence in anti-money laundering?",
+   "expected": "Customer due diligence, or CDD, is the set of checks a firm must do on its customers and, where applicable, their beneficial owners. It is sometimes called know your customer.",
+   "browser": "Customer due diligence, or CDD, is the set of checks a firm must do on its customers and, where applicable, their beneficial owners. It is sometimes called know your customer.",
+   "seconds": 0.407,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-02",
+   "question": "When does customer due diligence have to be done?",
+   "expected": "A firm must apply customer due diligence when it establishes a business relationship, carries out certain occasional transactions, suspects money laundering or terrorist financing, or doubts identity information it already holds.",
+   "browser": "A firm must apply customer due diligence when it establishes a business relationship, carries out certain occasional transactions, suspects money laundering or terrorist financing, or doubts identity information it already holds.",
+   "seconds": 0.337,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-03",
+   "question": "What are the core steps of customer due diligence?",
+   "expected": "The firm must identify the customer, verify the customer's identity, and assess the purpose and intended nature of the business relationship or occasional transaction.",
+   "browser": "The firm must identify the customer, verify the customer's identity, and assess the purpose and intended nature of the business relationship or occasional transaction.",
+   "seconds": 0.24,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-04",
+   "question": "What does verification of a customer's identity mean?",
+   "expected": "To verify means to check identity against documents or information obtained from a reliable source that is independent of the person being verified.",
+   "browser": "To verify means to check identity against documents or information obtained from a reliable source that is independent of the person being verified.",
+   "seconds": 0.245,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-05",
+   "question": "What identifying details should be collected for an individual customer?",
+   "expected": "As a minimum, a firm should obtain the individual's full name, date of birth and residential address.",
+   "browser": "As a minimum, a firm should obtain the individual's full name, date of birth and residential address.",
+   "seconds": 0.256,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-06",
+   "question": "What kinds of document can be used to confirm a person's identity?",
+   "expected": "Identity can be verified with a government-issued photo document, such as a valid passport, a photocard driving licence or a national identity card.",
+   "browser": "Identity can be verified with a government-issued photo document, such as a valid passport, a photocard driving licence or a national identity card.",
+   "seconds": 0.372,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-07",
+   "question": "By when must a customer's identity be verified?",
+   "expected": "A customer's identity must be verified before the business relationship is established or the transaction is carried out.",
+   "browser": "A customer's identity must be verified before the business relationship is established or the transaction is carried out.",
+   "seconds": 0.211,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-08",
+   "question": "Can identity checks be finished after business has begun?",
+   "expected": "Only if this is necessary not to interrupt the normal conduct of business and there is little risk of money laundering or terrorist financing. Verification must then be completed as soon as practicable.",
+   "browser": "Only if this is necessary not to interrupt the normal conduct of business and there is little risk of money laundering or terrorist financing. Verification must then be completed as soon as practicable.",
+   "seconds": 0.368,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-09",
+   "question": "What does a firm have to do if customer due diligence fails?",
+   "expected": "The firm must identify the customer, verify the customer's identity, and assess the purpose and intended nature of the business relationship or occasional transaction.",
+   "browser": "The firm must identify the customer, verify the customer's identity, and assess the purpose and intended nature of the business relationship or occasional transaction.",
+   "seconds": 0.257,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-10",
+   "question": "What is a business relationship for CDD purposes?",
+   "expected": "A business relationship is a business, professional or commercial relationship between a firm and a customer that the firm expects, when contact is established, to have an element of duration.",
+   "browser": "A business relationship is a business, professional or commercial relationship between a firm and a customer that the firm expects, when contact is established, to have an element of duration.",
+   "seconds": 0.276,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-11",
+   "question": "What is an occasional transaction in AML?",
+   "expected": "An occasional transaction is a transaction that is not carried out as part of a business relationship.",
+   "browser": "An occasional transaction is a transaction that is not carried out as part of a business relationship.",
+   "seconds": 0.164,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-12",
+   "question": "How large does an occasional transaction have to be for CDD?",
+   "expected": "Most firms must apply customer due diligence to an occasional transaction of £12,000 or more. Some sectors, such as high value dealers and casinos, have their own thresholds.",
+   "browser": "Most firms must apply customer due diligence to an occasional transaction of £12,000 or more. Some sectors, such as high value dealers and casinos, have their own thresholds.",
+   "seconds": 0.311,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-13",
+   "question": "What is the limit for CDD on a transfer of funds?",
+   "expected": "A firm must apply customer due diligence to an occasional transaction that is a transfer of funds exceeding £800.",
+   "browser": "A firm must apply customer due diligence to an occasional transaction that is a transfer of funds exceeding £800.",
+   "seconds": 0.211,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-14",
+   "question": "Must linked transactions be counted together?",
+   "expected": "Yes. The threshold can be reached in a single operation or in several operations that appear to be linked, so linked transactions are counted together.",
+   "browser": "Yes. The threshold can be reached in a single operation or in several operations that appear to be linked, so linked transactions are counted together.",
+   "seconds": 0.292,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-15",
+   "question": "At what times must existing customers get customer due diligence?",
+   "expected": "When it becomes aware that the customer's circumstances relevant to its risk assessment have changed, and at other appropriate times on a risk-based approach.",
+   "browser": "When it becomes aware that the customer's circumstances relevant to its risk assessment have changed, and at other appropriate times on a risk-based approach.",
+   "seconds": 0.28,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-16",
+   "question": "What is the definition of a company's beneficial owner?",
+   "expected": "For a company, a beneficial owner is an individual who ultimately owns or controls more than 25% of the shares or voting rights, or who otherwise exercises ultimate control over its management.",
+   "browser": "For a company, a beneficial owner is an individual who ultimately owns or controls more than 25% of the shares or voting rights, or who otherwise exercises ultimate control over its management.",
+   "seconds": 0.382,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-17",
+   "question": "What is required for the beneficial owner of a customer?",
+   "expected": "The firm must identify the beneficial owner and take reasonable measures to verify their identity, so that it is satisfied that it knows who the beneficial owner is.",
+   "browser": "The firm must identify the beneficial owner and take reasonable measures to verify their identity, so that it is satisfied that it knows who the beneficial owner is.",
+   "seconds": 0.247,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-18",
+   "question": "Which details must a firm get and verify for a company?",
+   "expected": "The firm must obtain and verify the company's name, its company number or other registration number, and the address of its registered office and, if different, its principal place of business.",
+   "browser": "The firm must obtain and verify the company's name, its company number or other registration number, and the address of its registered office and, if different, its principal place of business.",
+   "seconds": 0.314,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-19",
+   "question": "Is a firm required to understand a legal person's ownership structure?",
+   "expected": "Yes. Where the customer is a legal person, trust, company or similar arrangement, the firm must take reasonable measures to understand its ownership and control structure.",
+   "browser": "Yes. Where the customer is a legal person, trust, company or similar arrangement, the firm must take reasonable measures to understand its ownership and control structure.",
+   "seconds": 0.282,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-20",
+   "question": "What does a firm do when a company's beneficial owner is unknown?",
+   "expected": "The firm must identify the beneficial owner and take reasonable measures to verify their identity, so that it is satisfied that it knows who the beneficial owner is.",
+   "browser": "The firm must identify the beneficial owner and take reasonable measures to verify their identity, so that it is satisfied that it knows who the beneficial owner is.",
+   "seconds": 0.287,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-21",
+   "question": "Is relying only on the registrar of companies enough for beneficial owners?",
+   "expected": "No. A firm does not meet its duty to identify and verify the beneficial owner by relying solely on information held by the registrar of companies.",
+   "browser": "No. A firm does not meet its duty to identify and verify the beneficial owner by relying solely on information held by the registrar of companies.",
+   "seconds": 0.304,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-22",
+   "question": "What CDD applies to a person who acts for a customer?",
+   "expected": "The firm must verify that the person is authorised to act on the customer's behalf, identify the person, and verify the person's identity from a reliable and independent source.",
+   "browser": "The firm must verify that the person is authorised to act on the customer's behalf, identify the person, and verify the person's identity from a reliable and independent source.",
+   "seconds": 0.308,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-23",
+   "question": "Can the extent of customer due diligence vary?",
+   "expected": "No. The extent of the measures must reflect the firm's risk assessment and the level of risk in the particular case, so it may differ from case to case.",
+   "browser": "No. The extent of the measures must reflect the firm's risk assessment and the level of risk in the particular case, so it may differ from case to case.",
+   "seconds": 0.274,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-24",
+   "question": "Can a firm depend on a third party's CDD checks?",
+   "expected": "Yes. A firm may rely on certain regulated third parties to apply customer due diligence measures, but the firm remains liable for any failure to apply them.",
+   "browser": "Yes. A firm may rely on certain regulated third parties to apply customer due diligence measures, but the firm remains liable for any failure to apply them.",
+   "seconds": 0.283,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-25",
+   "question": "Must the extent of CDD be demonstrated to the supervisory authority?",
+   "expected": "Yes. A firm must be able to demonstrate to its supervisory authority that the extent of its customer due diligence measures is appropriate to the risks of money laundering and terrorist financing.",
+   "browser": "Yes. A firm must be able to demonstrate to its supervisory authority that the extent of its customer due diligence measures is appropriate to the risks of money laundering and terrorist financing.",
+   "seconds": 0.33,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "CDD-26",
+   "question": "When can a firm apply SDD to a customer?",
+   "expected": "A firm may apply simplified customer due diligence where it determines that the business relationship or transaction presents a low degree of risk of money laundering and terrorist financing.",
+   "browser": "A firm may apply simplified customer due diligence where it determines that the business relationship or transaction presents a low degree of risk of money laundering and terrorist financing.",
+   "seconds": 0.286,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-01",
+   "question": "What is enhanced customer due diligence?",
+   "expected": "Enhanced due diligence is an increased level of due diligence that applies in situations that present a high risk of money laundering or terrorist financing. It means taking additional measures to manage and mitigate those risks.",
+   "browser": "Enhanced due diligence is an increased level of due diligence that applies in situations that present a high risk of money laundering or terrorist financing. It means taking additional measures to manage and mitigate those risks.",
+   "seconds": 0.289,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-02",
+   "question": "Which cases need enhanced due diligence?",
+   "expected": "Enhanced due diligence is an increased level of due diligence that applies in situations that present a high risk of money laundering or terrorist financing. It means taking additional measures to manage and mitigate those risks.",
+   "browser": "Enhanced due diligence is an increased level of due diligence that applies in situations that present a high risk of money laundering or terrorist financing. It means taking additional measures to manage and mitigate those risks.",
+   "seconds": 0.294,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-03",
+   "question": "Is EDD applied as well as normal CDD?",
+   "expected": "No. Enhanced due diligence measures and enhanced ongoing monitoring are applied in addition to the normal customer due diligence measures.",
+   "browser": "No. Enhanced due diligence measures and enhanced ongoing monitoring are applied in addition to the normal customer due diligence measures.",
+   "seconds": 0.226,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-04",
+   "question": "What does call for action country mean in the Regulations?",
+   "expected": "A FATF call for action country is a country named on the list of High-Risk Jurisdictions subject to a Call for Action published by the Financial Action Task Force.",
+   "browser": "A FATF call for action country is a country named on the list of High-Risk Jurisdictions subject to a Call for Action published by the Financial Action Task Force.",
+   "seconds": 0.308,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-05",
+   "question": "What does EDD involve for a FATF call for action country customer?",
+   "expected": "The firm must obtain additional information on the customer, the beneficial owner and the nature of the relationship, obtain information on the source of funds and source of wealth, get senior management approval, and conduct enhanced monitoring.",
+   "browser": "The firm must obtain additional information on the customer, the beneficial owner and the nature of the relationship, obtain information on the source of funds and source of wealth, get senior management approval, and conduct enhanced monitoring.",
+   "seconds": 0.337,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-06",
+   "question": "Must senior management approve continuing a relationship with a call for action country customer?",
+   "expected": "Yes. The firm must obtain the approval of senior management for establishing or continuing a business relationship with a person established in a FATF call for action country.",
+   "browser": "Yes. The firm must obtain the approval of senior management for establishing or continuing a business relationship with a person established in a FATF call for action country.",
+   "seconds": 0.301,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-07",
+   "question": "What is meant by a customer being established in a country?",
+   "expected": "A legal person is established in a country if it is incorporated there or has its principal place of business there. An individual is established in a country if they are resident there.",
+   "browser": "A legal person is established in a country if it is incorporated there or has its principal place of business there. An individual is established in a country if they are resident there.",
+   "seconds": 0.326,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-08",
+   "question": "Is birthplace the test for being established in a country?",
+   "expected": "No. An individual is established in a country if they are resident there, but not merely because they were born in that country.",
+   "browser": "No. An individual is established in a country if they are resident there, but not merely because they were born in that country.",
+   "seconds": 0.283,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-09",
+   "question": "When must EDD be applied to unusual transactions?",
+   "expected": "Enhanced due diligence is required where a transaction is unusually complex or unusually large, where there is an unusual pattern of transactions, or where the transactions have no apparent economic or legal purpose.",
+   "browser": "Enhanced due diligence is required where a transaction is unusually complex or unusually large, where there is an unusual pattern of transactions, or where the transactions have no apparent economic or legal purpose.",
+   "seconds": 0.309,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-10",
+   "question": "What must a firm examine for an unusually complex transaction?",
+   "expected": "The firm must, as far as reasonably possible, examine the background and purpose of the transaction, and increase its monitoring of the business relationship to decide whether the transaction or the relationship appears suspicious.",
+   "browser": "The firm must, as far as reasonably possible, examine the background and purpose of the transaction, and increase its monitoring of the business relationship to decide whether the transaction or the relationship appears suspicious.",
+   "seconds": 0.336,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-11",
+   "question": "What applies if a customer has given false or stolen ID and the firm continues?",
+   "expected": "The firm must apply enhanced due diligence if it discovers that a customer has provided false or stolen identification documents or information and it proposes to continue to deal with that customer.",
+   "browser": "The firm must apply enhanced due diligence if it discovers that a customer has provided false or stolen identification documents or information and it proposes to continue to deal with that customer.",
+   "seconds": 0.372,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-12",
+   "question": "Which measures can a firm take as enhanced due diligence?",
+   "expected": "Depending on the case, the firm may seek additional independent and reliable sources to verify information, take further steps to understand the customer's background, ownership and financial situation, and increase its monitoring of the relationship.",
+   "browser": "Depending on the case, the firm may seek additional independent and reliable sources to verify information, take further steps to understand the customer's background, ownership and financial situation, and increase its monitoring of the relationship.",
+   "seconds": 0.383,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-13",
+   "question": "Which customer risk factors may mean high risk?",
+   "expected": "Customer risk factors include a business relationship conducted in unusual circumstances, a cash intensive business, a company with nominee shareholders or bearer shares, and an unusual or excessively complex corporate structure.",
+   "browser": "Customer risk factors include a business relationship conducted in unusual circumstances, a cash intensive business, a company with nominee shareholders or bearer shares, and an unusual or excessively complex corporate structure.",
+   "seconds": 0.359,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-14",
+   "question": "Which product or service risk factors may mean high risk?",
+   "expected": "Product and service risk factors include private banking, products that might favour anonymity, non-face-to-face business without safeguards, and payments received from unknown or unassociated third parties.",
+   "browser": "Product and service risk factors include private banking, products that might favour anonymity, non-face-to-face business without safeguards, and payments received from unknown or unassociated third parties.",
+   "seconds": 0.395,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-15",
+   "question": "Which geographical risk factors may mean high risk?",
+   "expected": "Geographical risk factors include countries without effective systems to counter money laundering, countries with significant levels of corruption or other criminal activity, countries subject to sanctions, and countries that fund or support terrorism.",
+   "browser": "Geographical risk factors include countries without effective systems to counter money laundering, countries with significant levels of corruption or other criminal activity, countries subject to sanctions, and countries that fund or support terrorism.",
+   "seconds": 0.301,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-16",
+   "question": "Is high risk automatic when there is a risk factor?",
+   "expected": "No. The presence of one or more risk factors may not always indicate that there is a high risk of money laundering or terrorist financing in a particular situation.",
+   "browser": "No. The presence of one or more risk factors may not always indicate that there is a high risk of money laundering or terrorist financing in a particular situation.",
+   "seconds": 0.306,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-17",
+   "question": "Is a non-face-to-face transaction a higher risk?",
+   "expected": "It can be. Non-face-to-face business relationships or transactions without certain safeguards, such as an electronic identification process, are a risk factor that the firm must take into account.",
+   "browser": "It can be. Non-face-to-face business relationships or transactions without certain safeguards, such as an electronic identification process, are a risk factor that the firm must take into account.",
+   "seconds": 0.381,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-18",
+   "question": "What is source of funds in customer due diligence?",
+   "expected": "Source of funds means the origin of the particular funds used in a transaction or business relationship, including the activity that generated them, such as savings from employment or an inheritance.",
+   "browser": "Source of funds means the origin of the particular funds used in a transaction or business relationship, including the activity that generated them, such as savings from employment or an inheritance.",
+   "seconds": 0.319,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-19",
+   "question": "What is source of wealth in customer due diligence?",
+   "expected": "Source of wealth means the origin of a customer's entire body of wealth. It describes the economic, business or commercial activities that generated the customer's overall net worth.",
+   "browser": "Source of wealth means the origin of a customer's entire body of wealth. It describes the economic, business or commercial activities that generated the customer's overall net worth.",
+   "seconds": 0.309,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-20",
+   "question": "Is source of wealth different from source of funds?",
+   "expected": "Yes, where necessary. Scrutiny of transactions during the relationship includes the source of funds where necessary.",
+   "browser": "Yes, where necessary. Scrutiny of transactions during the relationship includes the source of funds where necessary.",
+   "seconds": 0.21,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-21",
+   "question": "Does a firm need more than knowing funds came from a UK bank account?",
+   "expected": "No. It is not enough to know that the money came from a UK bank account. The firm should understand how and from where the customer got the money for the transaction.",
+   "browser": "No. It is not enough to know that the money came from a UK bank account. The firm should understand how and from where the customer got the money for the transaction.",
+   "seconds": 0.323,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-22",
+   "question": "What proof of source of funds can a firm accept?",
+   "expected": "Source of funds may be evidenced by, for example, bank statements that show sufficient and regular credits, or that show gifted funds matching the amount described by the customer.",
+   "browser": "Source of funds may be evidenced by, for example, bank statements that show sufficient and regular credits, or that show gifted funds matching the amount described by the customer.",
+   "seconds": 0.344,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-23",
+   "question": "What proof of source of wealth can a firm accept?",
+   "expected": "Depending on the customer, evidence of source of wealth may include audited accounts, share registers, property portfolios, bank statements or other reliable documents.",
+   "browser": "Depending on the customer, evidence of source of wealth may include audited accounts, share registers, property portfolios, bank statements or other reliable documents.",
+   "seconds": 0.319,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-24",
+   "question": "Must every asset be accounted for in a source of wealth check?",
+   "expected": "No. The firm does not have to account for all of a customer's assets, but it should build a rationale for why the customer has such wealth and gain assurance that it was obtained through legal means.",
+   "browser": "No. The firm does not have to account for all of a customer's assets, but it should build a rationale for why the customer has such wealth and gain assurance that it was obtained through legal means.",
+   "seconds": 0.365,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "EDD-25",
+   "question": "What should a firm providing life insurance look at when deciding on high risk?",
+   "expected": "A firm that provides a life insurance policy must consider the nature and identity of the beneficiary of the policy when assessing whether there is a high risk of money laundering or terrorist financing.",
+   "browser": "A firm that provides a life insurance policy must consider the nature and identity of the beneficiary of the policy when assessing whether there is a high risk of money laundering or terrorist financing.",
+   "seconds": 0.344,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-01",
+   "question": "What is the definition of a PEP?",
+   "expected": "A politically exposed person, or PEP, is an individual who is entrusted with prominent public functions, other than as a middle-ranking or more junior official.",
+   "browser": "A politically exposed person, or PEP, is an individual who is entrusted with prominent public functions, other than as a middle-ranking or more junior official.",
+   "seconds": 0.32,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-02",
+   "question": "What roles make a person politically exposed?",
+   "expected": "Examples include heads of state, heads of government, ministers, members of parliament, members of supreme courts, ambassadors, high-ranking officers in the armed forces and board members of central banks.",
+   "browser": "Examples include heads of state, heads of government, ministers, members of parliament, members of supreme courts, ambassadors, high-ranking officers in the armed forces and board members of central banks.",
+   "seconds": 0.458,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-03",
+   "question": "Are middle-ranking or junior officials PEPs?",
+   "expected": "No. A middle-ranking or more junior official is not a politically exposed person.",
+   "browser": "No. A middle-ranking or more junior official is not a politically exposed person.",
+   "seconds": 0.267,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-04",
+   "question": "Why are politically exposed persons a higher risk?",
+   "expected": "PEPs may present a high risk of money laundering because of their prominent public functions, which can make them a target for bribery and corruption attempts. This is not a suggestion that a PEP is corrupt.",
+   "browser": "PEPs may present a high risk of money laundering because of their prominent public functions, which can make them a target for bribery and corruption attempts. This is not a suggestion that a PEP is corrupt.",
+   "seconds": 0.388,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-05",
+   "question": "What systems and procedures are required for PEPs?",
+   "expected": "A firm must have appropriate risk-management systems and procedures to determine whether a customer or a customer's beneficial owner is a PEP, or a family member or known close associate of a PEP, and to manage the enhanced risks.",
+   "browser": "A firm must have appropriate risk-management systems and procedures to determine whether a customer or a customer's beneficial owner is a PEP, or a family member or known close associate of a PEP, and to manage the enhanced risks.",
+   "seconds": 0.35,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-06",
+   "question": "What is a family member of a politically exposed person?",
+   "expected": "A family member of a PEP includes the PEP's spouse or civil partner, the PEP's children and their spouses or civil partners, and the PEP's parents.",
+   "browser": "A family member of a PEP includes the PEP's spouse or civil partner, the PEP's children and their spouses or civil partners, and the PEP's parents.",
+   "seconds": 0.351,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-07",
+   "question": "Who are known close associates?",
+   "expected": "A known close associate is an individual known to have joint beneficial ownership of a legal entity or arrangement with a PEP, or any other close business relations with a PEP, or who solely owns an entity set up for the benefit of a PEP.",
+   "browser": "A known close associate is an individual known to have joint beneficial ownership of a legal entity or arrangement with a PEP, or any other close business relations with a PEP, or who solely owns an entity set up for the benefit of a PEP.",
+   "seconds": 0.356,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-08",
+   "question": "Do family members and close associates of a PEP get EDD?",
+   "expected": "Yes. Enhanced due diligence must be applied to a PEP and also to a family member or known close associate of a PEP.",
+   "browser": "Yes. Enhanced due diligence must be applied to a PEP and also to a family member or known close associate of a PEP.",
+   "seconds": 0.244,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-09",
+   "question": "What risk assessment is needed for a PEP customer?",
+   "expected": "The firm must assess the level of risk associated with that customer and the extent of the enhanced customer due diligence measures to be applied.",
+   "browser": "The firm must assess the level of risk associated with that customer and the extent of the enhanced customer due diligence measures to be applied.",
+   "seconds": 0.221,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-10",
+   "question": "What is the difference between a domestic and non-domestic PEP?",
+   "expected": "A domestic PEP is a politically exposed person entrusted with prominent public functions by the United Kingdom. A non-domestic PEP is any PEP who is not a domestic PEP.",
+   "browser": "A domestic PEP is a politically exposed person entrusted with prominent public functions by the United Kingdom. A non-domestic PEP is any PEP who is not a domestic PEP.",
+   "seconds": 0.363,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-11",
+   "question": "Does a UK PEP start from a lower level of risk?",
+   "expected": "Yes, as a starting point. A domestic PEP is assessed as presenting a lower level of risk than a non-domestic PEP, and if no enhanced risk factors are present, less enhanced due diligence is applied.",
+   "browser": "Yes, as a starting point. A domestic PEP is assessed as presenting a lower level of risk than a non-domestic PEP, and if no enhanced risk factors are present, less enhanced due diligence is applied.",
+   "seconds": 0.361,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-12",
+   "question": "What enhanced steps must a firm take for a PEP?",
+   "expected": "The firm must have approval from senior management, take adequate measures to establish the source of wealth and source of funds, and conduct enhanced ongoing monitoring of the business relationship.",
+   "browser": "The firm must have approval from senior management, take adequate measures to establish the source of wealth and source of funds, and conduct enhanced ongoing monitoring of the business relationship.",
+   "seconds": 0.281,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-13",
+   "question": "Who must approve continuing a relationship with a PEP?",
+   "expected": "Senior management must approve establishing or continuing a business relationship with a PEP, or with a family member or known close associate of a PEP.",
+   "browser": "Senior management must approve establishing or continuing a business relationship with a PEP, or with a family member or known close associate of a PEP.",
+   "seconds": 0.279,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-14",
+   "question": "Does a firm have to establish source of funds for a PEP?",
+   "expected": "Yes. The firm must take adequate measures to establish the source of wealth and the source of funds involved in the business relationship or transactions with the PEP.",
+   "browser": "Yes. The firm must take adequate measures to establish the source of wealth and the source of funds involved in the business relationship or transactions with the PEP.",
+   "seconds": 0.274,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-15",
+   "question": "What is the minimum period for PEP measures after leaving office?",
+   "expected": "The firm must continue to apply the measures for at least 12 months after the person ceased to hold the prominent public function, or for longer if it considers that appropriate to address the risks.",
+   "browser": "The firm must continue to apply the measures for at least 12 months after the person ceased to hold the prominent public function, or for longer if it considers that appropriate to address the risks.",
+   "seconds": 0.345,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-16",
+   "question": "Are a former PEP's family members still treated as PEPs?",
+   "expected": "No. Once the PEP is no longer entrusted with a prominent public function, the firm is no longer required to apply the PEP measures to that PEP's family members or known close associates.",
+   "browser": "No. Once the PEP is no longer entrusted with a prominent public function, the firm is no longer required to apply the PEP measures to that PEP's family members or known close associates.",
+   "seconds": 0.364,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-17",
+   "question": "How do firms identify politically exposed persons?",
+   "expected": "A politically exposed person, or PEP, is an individual who is entrusted with prominent public functions, other than as a middle-ranking or more junior official.",
+   "browser": "A politically exposed person, or PEP, is an individual who is entrusted with prominent public functions, other than as a middle-ranking or more junior official.",
+   "seconds": 0.315,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-18",
+   "question": "What information should a firm use to decide if someone is a known close associate?",
+   "expected": "The firm need only have regard to information which is in its possession, or to credible information which is publicly available.",
+   "browser": "The firm need only have regard to information which is in its possession, or to credible information which is publicly available.",
+   "seconds": 0.277,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-19",
+   "question": "Do UK local councillors count as PEPs?",
+   "expected": "No. Members of parliament and of devolved administrations are PEPs, but this does not include members of local government in the UK.",
+   "browser": "No. Members of parliament and of devolved administrations are PEPs, but this does not include members of local government in the UK.",
+   "seconds": 0.28,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-20",
+   "question": "When can a PEP be treated as lower risk?",
+   "expected": "A PEP may be lower risk if they hold office in a country with low levels of corruption, political stability and strong state institutions, or if they are subject to rigorous disclosure requirements.",
+   "browser": "A PEP may be lower risk if they hold office in a country with low levels of corruption, political stability and strong state institutions, or if they are subject to rigorous disclosure requirements.",
+   "seconds": 0.315,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-21",
+   "question": "Which signs make a PEP high risk?",
+   "expected": "A PEP may be higher risk if they are from or connected to a country with high levels of corruption, or if their lifestyle or wealth does not match what is known of their income source.",
+   "browser": "A PEP may be higher risk if they are from or connected to a country with high levels of corruption, or if their lifestyle or wealth does not match what is known of their income source.",
+   "seconds": 0.318,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-22",
+   "question": "What PEP checks apply to long-term insurance policies?",
+   "expected": "A firm providing a long-term insurance policy must take reasonable measures to determine whether a beneficiary of the policy, or the beneficial owner of a beneficiary, is a PEP or a family member or known close associate of a PEP.",
+   "browser": "A firm providing a long-term insurance policy must take reasonable measures to determine whether a beneficiary of the policy, or the beneficial owner of a beneficiary, is a PEP or a family member or known close associate of a PEP.",
+   "seconds": 0.348,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-23",
+   "question": "When must the beneficiary PEP check be completed?",
+   "expected": "The check must be made before any payment is made under the insurance policy, or before the benefit of the policy is assigned in whole or in part to another person.",
+   "browser": "The check must be made before any payment is made under the insurance policy, or before the benefit of the policy is assigned in whole or in part to another person.",
+   "seconds": 0.276,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-24",
+   "question": "What is needed before an insurance policy pays a PEP?",
+   "expected": "The firm must ensure that its senior management is informed before it pays out under the policy, and that its entire business relationship with the policy holder is scrutinised on an ongoing basis.",
+   "browser": "The firm must ensure that its senior management is informed before it pays out under the policy, and that its entire business relationship with the policy holder is scrutinised on an ongoing basis.",
+   "seconds": 0.337,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "PEP-25",
+   "question": "Does having a PEP as beneficial owner make a company a PEP?",
+   "expected": "No. A firm should identify when a PEP is a beneficial owner of a corporate body and take appropriate measures based on its risk assessment, but this does not make the legal entity or its other beneficial owners PEPs.",
+   "browser": "No. A firm should identify when a PEP is a beneficial owner of a corporate body and take appropriate measures based on its risk assessment, but this does not make the legal entity or its other beneficial owners PEPs.",
+   "seconds": 0.325,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-01",
+   "question": "What is the risk assessment a firm does for money laundering and terrorist financing?",
+   "expected": "The firm must take into account risk factors relating to its customers, the countries or geographic areas in which it operates, its products or services, its transactions and its delivery channels.",
+   "browser": "The firm must take into account risk factors relating to its customers, the countries or geographic areas in which it operates, its products or services, its transactions and its delivery channels.",
+   "seconds": 0.329,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-02",
+   "question": "Is every supervised business required to do a risk assessment?",
+   "expected": "Yes. Every supervised business must carry out a risk assessment to identify and assess the money laundering and terrorist financing risks it may face.",
+   "browser": "Yes. Every supervised business must carry out a risk assessment to identify and assess the money laundering and terrorist financing risks it may face.",
+   "seconds": 0.234,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-03",
+   "question": "What is a firm's risk assessment for?",
+   "expected": "A risk assessment is the set of appropriate steps a firm takes to identify and assess the risks of money laundering and terrorist financing to which its business is subject.",
+   "browser": "A risk assessment is the set of appropriate steps a firm takes to identify and assess the risks of money laundering and terrorist financing to which its business is subject.",
+   "seconds": 0.252,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-04",
+   "question": "What risk factors must be considered in a firm's risk assessment?",
+   "expected": "The firm must take into account risk factors relating to its customers, the countries or geographic areas in which it operates, its products or services, its transactions and its delivery channels.",
+   "browser": "The firm must take into account risk factors relating to its customers, the countries or geographic areas in which it operates, its products or services, its transactions and its delivery channels.",
+   "seconds": 0.324,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-05",
+   "question": "What information from HMRC should a firm's risk assessment consider?",
+   "expected": "The firm must take into account information made available by its supervisory authority. For HMRC this includes its guidance, its sector risk assessment and the National Risk Assessments.",
+   "browser": "The firm must take into account information made available by its supervisory authority. For HMRC this includes its guidance, its sector risk assessment and the National Risk Assessments.",
+   "seconds": 0.268,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-06",
+   "question": "Is the size and nature of a firm relevant to its risk assessment?",
+   "expected": "Yes. In deciding what steps are appropriate for its risk assessment, a firm must take into account the size and nature of its business.",
+   "browser": "Yes. In deciding what steps are appropriate for its risk assessment, a firm must take into account the size and nature of its business.",
+   "seconds": 0.256,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-07",
+   "question": "Does a money laundering risk assessment need to be recorded in writing?",
+   "expected": "Yes. A firm must keep an up-to-date record in writing of all the steps it has taken in its risk assessment, unless its supervisor tells it in writing that this is not needed.",
+   "browser": "Yes. A firm must keep an up-to-date record in writing of all the steps it has taken in its risk assessment, unless its supervisor tells it in writing that this is not needed.",
+   "seconds": 0.356,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-08",
+   "question": "What does the record of a risk assessment need to include?",
+   "expected": "It must record the risk factors taken into account, the information and sources used, and the date the assessment was carried out and of any review or change.",
+   "browser": "It must record the risk factors taken into account, the information and sources used, and the date the assessment was carried out and of any review or change.",
+   "seconds": 0.262,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-09",
+   "question": "Is a firm required to give its risk assessment to its supervisory authority?",
+   "expected": "Yes. On request, a firm must provide its risk assessment, the information on which it was based and its written record of the steps taken.",
+   "browser": "Yes. On request, a firm must provide its risk assessment, the information on which it was based and its written record of the steps taken.",
+   "seconds": 0.257,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-10",
+   "question": "What is a risk-based approach in anti-money laundering?",
+   "expected": "A risk-based approach means tailoring the measures that manage and reduce risk to the level of risk the firm has assessed, so that it focuses its efforts and resources where the risks are highest.",
+   "browser": "A risk-based approach means tailoring the measures that manage and reduce risk to the level of risk the firm has assessed, so that it focuses its efforts and resources where the risks are highest.",
+   "seconds": 0.369,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-11",
+   "question": "Is a firm allowed to use a generic template risk assessment?",
+   "expected": "It can, but the template must be fully adapted to the firm's own business and sector. A risk assessment must be specifically tailored to the business.",
+   "browser": "It can, but the template must be fully adapted to the firm's own business and sector. A risk assessment must be specifically tailored to the business.",
+   "seconds": 0.34,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-12",
+   "question": "Is a firm responsible for a risk assessment that a third party carried out?",
+   "expected": "Yes. If a third party carries out the risk assessment, it remains the firm's responsibility to make sure it properly reflects the risks its business faces.",
+   "browser": "Yes. If a third party carries out the risk assessment, it remains the firm's responsibility to make sure it properly reflects the risks its business faces.",
+   "seconds": 0.314,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-13",
+   "question": "How often does a firm have to review its risk assessment?",
+   "expected": "HMRC expects a risk assessment to be reviewed at least annually, and updated whenever there is a change that may affect the firm's risk exposure.",
+   "browser": "HMRC expects a risk assessment to be reviewed at least annually, and updated whenever there is a change that may affect the firm's risk exposure.",
+   "seconds": 0.297,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-14",
+   "question": "Which changes should make a firm update its risk assessment?",
+   "expected": "Examples are offering a new product or service, a change in client base, operating in a new jurisdiction, using new technology, a change of ownership, or new risks emerging.",
+   "browser": "Examples are offering a new product or service, a change in client base, operating in a new jurisdiction, using new technology, a change of ownership, or new risks emerging.",
+   "seconds": 0.342,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-15",
+   "question": "What should a firm note when a risk assessment review leads to no change?",
+   "expected": "It should still record the review date and the reasons for keeping the current assessment.",
+   "browser": "It should still record the review date and the reasons for keeping the current assessment.",
+   "seconds": 0.214,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-16",
+   "question": "How long should previous versions of a risk assessment be retained?",
+   "expected": "HMRC says copies of all previous versions of a risk assessment should be kept for a minimum of 5 years.",
+   "browser": "HMRC says copies of all previous versions of a risk assessment should be kept for a minimum of 5 years.",
+   "seconds": 0.286,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-17",
+   "question": "What should a firm do when it spots a risk factor but concludes the overall risk is not high?",
+   "expected": "HMRC expects the firm to make sure its rationale is justifiable, clearly record the reasons for its decision, and provide that record to HMRC on request.",
+   "browser": "HMRC expects the firm to make sure its rationale is justifiable, clearly record the reasons for its decision, and provide that record to HMRC on request.",
+   "seconds": 0.381,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-18",
+   "question": "Should a risk assessment take a holistic view of the risk factors?",
+   "expected": "It should be approached holistically. The firm should take into account the full range of relevant risk factors to form an overall judgment.",
+   "browser": "It should be approached holistically. The firm should take into account the full range of relevant risk factors to form an overall judgment.",
+   "seconds": 0.332,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-19",
+   "question": "What must a firm put in place to manage the risks found in its risk assessment?",
+   "expected": "The firm must establish and maintain policies, controls and procedures to mitigate and manage effectively the risks of money laundering and terrorist financing identified in its risk assessment.",
+   "browser": "The firm must establish and maintain policies, controls and procedures to mitigate and manage effectively the risks of money laundering and terrorist financing identified in its risk assessment.",
+   "seconds": 0.294,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-20",
+   "question": "Who is required to approve a firm's anti-money laundering policies?",
+   "expected": "Its senior management. The policies, controls and procedures must also be proportionate to the size and nature of the business.",
+   "browser": "Its senior management. The policies, controls and procedures must also be proportionate to the size and nature of the business.",
+   "seconds": 0.266,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-21",
+   "question": "Is a firm required to review and update its policies, controls and procedures?",
+   "expected": "Yes. A firm must regularly review and update its policies, controls and procedures so that they keep managing the risks found in its risk assessment.",
+   "browser": "Yes. A firm must regularly review and update its policies, controls and procedures so that they keep managing the risks found in its risk assessment.",
+   "seconds": 0.279,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-22",
+   "question": "What should a firm do about money laundering risk when it takes on new technology?",
+   "expected": "It must take appropriate measures before and during the adoption to assess and, if necessary, mitigate any money laundering or terrorist financing risks it may cause.",
+   "browser": "It must take appropriate measures before and during the adoption to assess and, if necessary, mitigate any money laundering or terrorist financing risks it may cause.",
+   "seconds": 0.298,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-23",
+   "question": "How does the firm's risk assessment affect the extent of customer due diligence?",
+   "expected": "Yes. The way a firm applies customer due diligence, and the extent of the measures, must reflect its risk assessment and its assessment of the risk in the particular case.",
+   "browser": "Yes. The way a firm applies customer due diligence, and the extent of the measures, must reflect its risk assessment and its assessment of the risk in the particular case.",
+   "seconds": 0.309,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-24",
+   "question": "What does a firm mean by delivery channels when assessing risk?",
+   "expected": "Delivery channels are the ways a firm deals with its customers, for example face to face, through intermediaries or online. The firm must assess the risks linked to each.",
+   "browser": "Delivery channels are the ways a firm deals with its customers, for example face to face, through intermediaries or online. The firm must assess the risks linked to each.",
+   "seconds": 0.323,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RA-25",
+   "question": "How can a firm keep informed about emerging money laundering risks?",
+   "expected": "Through published guidance such as HMRC guidance and alerts and the National Risk Assessments, open-source material, government alerts, industry bodies and professional networks.",
+   "browser": "Through published guidance such as HMRC guidance and alerts and the National Risk Assessments, open-source material, government alerts, industry bodies and professional networks.",
+   "seconds": 0.349,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-01",
+   "question": "What is ongoing monitoring in anti-money laundering?",
+   "expected": "Ongoing monitoring means continuing to monitor a business relationship after it is established and for its duration, so that the firm knows its transactions match what it knows about the customer.",
+   "browser": "Ongoing monitoring means continuing to monitor a business relationship after it is established and for its duration, so that the firm knows its transactions match what it knows about the customer.",
+   "seconds": 0.297,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-02",
+   "question": "Does a firm have a legal duty to carry out ongoing monitoring?",
+   "expected": "Yes. A firm must conduct ongoing monitoring of a business relationship.",
+   "browser": "Yes. A firm must conduct ongoing monitoring of a business relationship.",
+   "seconds": 0.166,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-03",
+   "question": "What activities are included in ongoing monitoring of a relationship?",
+   "expected": "Ongoing monitoring means continuing to monitor a business relationship after it is established and for its duration, so that the firm knows its transactions match what it knows about the customer.",
+   "browser": "Ongoing monitoring means continuing to monitor a business relationship after it is established and for its duration, so that the firm knows its transactions match what it knows about the customer.",
+   "seconds": 0.297,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-04",
+   "question": "Why does ongoing monitoring involve scrutinising transactions?",
+   "expected": "To make sure the transactions are consistent with the firm's knowledge of the customer, the customer's business and the customer's risk profile.",
+   "browser": "To make sure the transactions are consistent with the firm's knowledge of the customer, the customer's business and the customer's risk profile.",
+   "seconds": 0.281,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-05",
+   "question": "Does ongoing monitoring include the source of funds?",
+   "expected": "Yes, where necessary. Scrutiny of transactions during the relationship includes the source of funds where necessary.",
+   "browser": "Yes, where necessary. Scrutiny of transactions during the relationship includes the source of funds where necessary.",
+   "seconds": 0.202,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-06",
+   "question": "Why does a firm need to keep customer due diligence information current?",
+   "expected": "To make sure the transactions are consistent with the firm's knowledge of the customer, the customer's business and the customer's risk profile.",
+   "browser": "To make sure the transactions are consistent with the firm's knowledge of the customer, the customer's business and the customer's risk profile.",
+   "seconds": 0.289,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-07",
+   "question": "What should a firm review for a corporate customer during ongoing monitoring?",
+   "expected": "It should review the client's beneficial ownership to make sure it remains accurate.",
+   "browser": "It should review the client's beneficial ownership to make sure it remains accurate.",
+   "seconds": 0.194,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-08",
+   "question": "What kinds of events should prompt action during ongoing monitoring?",
+   "expected": "Changes in the customer's circumstances that could affect their risk assessment, unusual transactions, changes relating to high-risk third countries, and doubts about information obtained before.",
+   "browser": "Changes in the customer's circumstances that could affect their risk assessment, unusual transactions, changes relating to high-risk third countries, and doubts about information obtained before.",
+   "seconds": 0.319,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-09",
+   "question": "When must customer due diligence be applied again to an existing customer?",
+   "expected": "When it becomes aware that the customer's circumstances relevant to its risk assessment have changed, and at other appropriate times on a risk-based approach.",
+   "browser": "When it becomes aware that the customer's circumstances relevant to its risk assessment have changed, and at other appropriate times on a risk-based approach.",
+   "seconds": 0.273,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-10",
+   "question": "What should a firm take into account when deciding to update due diligence on a current customer?",
+   "expected": "Any sign that the identity of the customer or beneficial owner has changed, transactions not consistent with what it knows, a change in the purpose of the relationship, or anything else affecting risk.",
+   "browser": "Any sign that the identity of the customer or beneficial owner has changed, transactions not consistent with what it knows, a change in the purpose of the relationship, or anything else affecting risk.",
+   "seconds": 0.399,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-11",
+   "question": "Is a change in the size or pattern of a customer's transactions a red flag?",
+   "expected": "Yes. HMRC lists a change in the size, frequency or pattern of a customer's transactions since the relationship began as a possible sign of suspicious activity.",
+   "browser": "Yes. HMRC lists a change in the size, frequency or pattern of a customer's transactions since the relationship began as a possible sign of suspicious activity.",
+   "seconds": 0.347,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-12",
+   "question": "What does enhanced monitoring mean for a customer in a FATF high-risk country?",
+   "expected": "It means increasing the number and timing of controls applied to the business relationship, and selecting patterns of transactions that need further examination.",
+   "browser": "It means increasing the number and timing of controls applied to the business relationship, and selecting patterns of transactions that need further examination.",
+   "seconds": 0.3,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-13",
+   "question": "When does a firm have to carry out enhanced ongoing monitoring?",
+   "expected": "Enhanced ongoing monitoring is required, in addition to normal customer due diligence, wherever enhanced due diligence applies, such as in high-risk cases and with PEPs.",
+   "browser": "Enhanced ongoing monitoring is required, in addition to normal customer due diligence, wherever enhanced due diligence applies, such as in high-risk cases and with PEPs.",
+   "seconds": 0.282,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-14",
+   "question": "What kind of ongoing monitoring is required for a PEP?",
+   "expected": "Yes. Where a business relationship with a PEP is entered into, the firm must conduct enhanced ongoing monitoring of it.",
+   "browser": "Yes. Where a business relationship with a PEP is entered into, the firm must conduct enhanced ongoing monitoring of it.",
+   "seconds": 0.212,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-15",
+   "question": "Can a firm monitor a lower-risk PEP less intensively?",
+   "expected": "Yes. For a PEP who presents a lower risk, ongoing monitoring can be less intensive, for example only when necessary to update due diligence information.",
+   "browser": "Yes. For a PEP who presents a lower risk, ongoing monitoring can be less intensive, for example only when necessary to update due diligence information.",
+   "seconds": 0.278,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-16",
+   "question": "Does a firm still have to monitor relationships under simplified due diligence?",
+   "expected": "Yes. Under simplified due diligence a firm must still carry out sufficient monitoring to detect any unusual or suspicious transactions.",
+   "browser": "Yes. Under simplified due diligence a firm must still carry out sufficient monitoring to detect any unusual or suspicious transactions.",
+   "seconds": 0.278,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-17",
+   "question": "Does the level of ongoing monitoring depend on the risk the firm has assessed?",
+   "expected": "Yes. A firm should use its risk assessment to decide the extent of due diligence, including how much ongoing monitoring is needed for the risk it has assessed.",
+   "browser": "Yes. A firm should use its risk assessment to decide the extent of due diligence, including how much ongoing monitoring is needed for the risk it has assessed.",
+   "seconds": 0.295,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-18",
+   "question": "Which unusual transactions must a firm's policies identify and scrutinise?",
+   "expected": "They must provide for identifying and scrutinising transactions that are unusually complex or unusually large, unusual patterns of transactions, and transactions with no apparent economic or legal purpose.",
+   "browser": "They must provide for identifying and scrutinising transactions that are unusually complex or unusually large, unusual patterns of transactions, and transactions with no apparent economic or legal purpose.",
+   "seconds": 0.355,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-19",
+   "question": "Is a sudden improvement in a customer's finances without explanation a red flag?",
+   "expected": "Yes. HMRC lists a significant or unexpected improvement in a customer's financial position, where the customer cannot give a proper explanation of where the money came from.",
+   "browser": "Yes. HMRC lists a significant or unexpected improvement in a customer's financial position, where the customer cannot give a proper explanation of where the money came from.",
+   "seconds": 0.403,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-20",
+   "question": "Is ongoing monitoring only needed for new customers?",
+   "expected": "No. Ongoing monitoring applies for the whole duration of a business relationship, and due diligence must also be applied to existing customers at appropriate times.",
+   "browser": "No. Ongoing monitoring applies for the whole duration of a business relationship, and due diligence must also be applied to existing customers at appropriate times.",
+   "seconds": 0.258,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-21",
+   "question": "Why should a firm keep monitoring customers it knows well?",
+   "expected": "Because even people a firm knows well may become involved in illegal activity, for example if their personal circumstances change or they face some new financial pressure.",
+   "browser": "Because even people a firm knows well may become involved in illegal activity, for example if their personal circumstances change or they face some new financial pressure.",
+   "seconds": 0.3,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-22",
+   "question": "What must a firm do if it doubts identity information it obtained earlier?",
+   "expected": "It must apply customer due diligence measures again, because doubts about the truth or adequacy of identity information obtained before are a trigger for due diligence.",
+   "browser": "It must apply customer due diligence measures again, because doubts about the truth or adequacy of identity information obtained before are a trigger for due diligence.",
+   "seconds": 0.35,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-23",
+   "question": "What can a firm do to increase its monitoring of a high-risk relationship?",
+   "expected": "It can increase the monitoring of the business relationship, including greater scrutiny of transactions.",
+   "browser": "It can increase the monitoring of the business relationship, including greater scrutiny of transactions.",
+   "seconds": 0.227,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-24",
+   "question": "Should a firm's systems be able to flag warning signs of suspicious activity?",
+   "expected": "Yes. HMRC says there are warning signs of suspicious activity that a firm's systems should be capable of picking up and flagging for attention.",
+   "browser": "Yes. HMRC says there are warning signs of suspicious activity that a firm's systems should be capable of picking up and flagging for attention.",
+   "seconds": 0.38,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "OM-25",
+   "question": "What does HMRC expect a firm to record about possible suspicious activity?",
+   "expected": "HMRC expects a record of the possible suspicious activity, the firm's assessment of the risk, and the reasons why it did or did not submit a suspicious activity report.",
+   "browser": "HMRC expects a record of the possible suspicious activity, the firm's assessment of the risk, and the reasons why it did or did not submit a suspicious activity report.",
+   "seconds": 0.29,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-01",
+   "question": "What is suspicious activity reporting in anti-money laundering?",
+   "expected": "Suspicious activity reporting is the process by which individuals and businesses report knowledge or suspicion of money laundering or terrorist financing to the UK Financial Intelligence Unit.",
+   "browser": "Suspicious activity reporting is the process by which individuals and businesses report knowledge or suspicion of money laundering or terrorist financing to the UK Financial Intelligence Unit.",
+   "seconds": 0.273,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-02",
+   "question": "Which UK body receives suspicious activity reports?",
+   "expected": "The UK Financial Intelligence Unit, known as the UKFIU, which sits within the National Crime Agency.",
+   "browser": "The UK Financial Intelligence Unit, known as the UKFIU, which sits within the National Crime Agency.",
+   "seconds": 0.206,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-03",
+   "question": "When does a person working in the regulated sector have to report money laundering?",
+   "expected": "When they know, suspect, or have reasonable grounds to know or suspect that another person is engaged in money laundering, they must disclose it to their nominated officer or directly to the UKFIU.",
+   "browser": "When they know, suspect, or have reasonable grounds to know or suspect that another person is engaged in money laundering, they must disclose it to their nominated officer or directly to the UKFIU.",
+   "seconds": 0.343,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-04",
+   "question": "What is the role of the nominated officer in a firm?",
+   "expected": "The person a firm must appoint to receive internal reports of suspicious activity from staff, assess them, and submit a suspicious activity report to the National Crime Agency when appropriate.",
+   "browser": "The person a firm must appoint to receive internal reports of suspicious activity from staff, assess them, and submit a suspicious activity report to the National Crime Agency when appropriate.",
+   "seconds": 0.285,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-05",
+   "question": "Is every firm required to appoint a nominated officer?",
+   "expected": "Yes, an individual in the firm must be appointed as nominated officer. A sole trader with no employees who does not act with anyone else needs no separate one but carries the duties personally.",
+   "browser": "Yes, an individual in the firm must be appointed as nominated officer. A sole trader with no employees who does not act with anyone else needs no separate one but carries the duties personally.",
+   "seconds": 0.358,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-06",
+   "question": "What must a nominated officer do when an internal disclosure is made?",
+   "expected": "Consider it in the light of any relevant information available to the firm, and decide whether it gives rise to knowledge or suspicion, or reasonable grounds for either, of money laundering.",
+   "browser": "Consider it in the light of any relevant information available to the firm, and decide whether it gives rise to knowledge or suspicion, or reasonable grounds for either, of money laundering.",
+   "seconds": 0.329,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-07",
+   "question": "When does a nominated officer have to submit a suspicious activity report?",
+   "expected": "If an internal disclosure gives rise to knowledge, suspicion or reasonable grounds for knowledge or suspicion, the nominated officer must submit a report to the UKFIU as soon as practicable.",
+   "browser": "If an internal disclosure gives rise to knowledge, suspicion or reasonable grounds for knowledge or suspicion, the nominated officer must submit a report to the UKFIU as soon as practicable.",
+   "seconds": 0.296,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-08",
+   "question": "When should an employee tell the nominated officer about a suspicion?",
+   "expected": "As soon as practicable, if they know or suspect that someone, not necessarily the customer, is involved in money laundering or terrorist financing.",
+   "browser": "As soon as practicable, if they know or suspect that someone, not necessarily the customer, is involved in money laundering or terrorist financing.",
+   "seconds": 0.267,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-09",
+   "question": "Does a firm need procedures for internal disclosures to the nominated officer?",
+   "expected": "Yes. A firm must have policies, controls and procedures setting out how, and in what circumstances, an internal disclosure should be made to the nominated officer.",
+   "browser": "Yes. A firm must have policies, controls and procedures setting out how, and in what circumstances, an internal disclosure should be made to the nominated officer.",
+   "seconds": 0.273,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-10",
+   "question": "Is it a criminal offence to fail to report money laundering?",
+   "expected": "Yes. It is a criminal offence for a person carrying out regulated activity, including a nominated officer, to fail to make a required disclosure of money laundering or terrorist financing.",
+   "browser": "Yes. It is a criminal offence for a person carrying out regulated activity, including a nominated officer, to fail to make a required disclosure of money laundering or terrorist financing.",
+   "seconds": 0.274,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-11",
+   "question": "What is meant by knowledge when reporting money laundering?",
+   "expected": "Having knowledge means actually knowing something to be true. Knowledge can also be inferred from the circumstances, for example from a failure to ask obvious questions.",
+   "browser": "Having knowledge means actually knowing something to be true. Knowledge can also be inferred from the circumstances, for example from a failure to ask obvious questions.",
+   "seconds": 0.325,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-12",
+   "question": "What is meant by suspicion for a suspicious activity report?",
+   "expected": "The threshold for suspicion is very low but must be based on facts or context. You need not know the exact offence, but you must be able to explain why you are suspicious.",
+   "browser": "The threshold for suspicion is very low but must be based on facts or context. You need not know the exact offence, but you must be able to explain why you are suspicious.",
+   "seconds": 0.319,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-13",
+   "question": "Is a feeling of unease enough to make a suspicious activity report?",
+   "expected": "Not normally. Feeling uneasy is not normally enough, but the feeling should not be ignored. It should be explored further to resolve it or to establish a suspicion.",
+   "browser": "Not normally. Feeling uneasy is not normally enough, but the feeling should not be ignored. It should be explored further to resolve it or to establish a suspicion.",
+   "seconds": 0.417,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-14",
+   "question": "What does having reasonable grounds to suspect money laundering mean?",
+   "expected": "It adds an objective test, so that the suspicion has a reasonable basis. You can have reasonable grounds on the facts as you understand them, even if those facts turn out to be wrong.",
+   "browser": "It adds an objective test, so that the suspicion has a reasonable basis. You can have reasonable grounds on the facts as you understand them, even if those facts turn out to be wrong.",
+   "seconds": 0.353,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-15",
+   "question": "Do you need proof that money laundering is happening before you report it?",
+   "expected": "No. You do not have to have evidence that money laundering or terrorist financing is taking place to have a suspicion.",
+   "browser": "No. You do not have to have evidence that money laundering or terrorist financing is taking place to have a suspicion.",
+   "seconds": 0.243,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-16",
+   "question": "What warning signs of money laundering can a new customer show?",
+   "expected": "The customer is reluctant to give identity details or gives fake documents, uses intermediaries to hide their involvement, has no apparent reason to use the firm, or pays in cash with weak reasons.",
+   "browser": "The customer is reluctant to give identity details or gives fake documents, uses intermediaries to hide their involvement, has no apparent reason to use the firm, or pays in cash with weak reasons.",
+   "seconds": 0.386,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-17",
+   "question": "What are examples of warning signs of money laundering in transactions?",
+   "expected": "A third party apparently unconnected with the customer pays, an unusually large cash transaction, the customer will not disclose the source of funds, or an unusual movement of funds into a company.",
+   "browser": "A third party apparently unconnected with the customer pays, an unusually large cash transaction, the customer will not disclose the source of funds, or an unusual movement of funds into a company.",
+   "seconds": 0.369,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-18",
+   "question": "What details should be included in a suspicious activity report?",
+   "expected": "Subject identifiers such as full name, date of birth and address, the other parties involved, the suspected predicate offence, and a clear description of the reasons for suspicion.",
+   "browser": "Subject identifiers such as full name, date of birth and address, the other parties involved, the suspected predicate offence, and a clear description of the reasons for suspicion.",
+   "seconds": 0.324,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-19",
+   "question": "How does a firm submit a suspicious activity report to the UKFIU?",
+   "expected": "Through the NCA SAR Portal, the UKFIU's recommended method. It is a secure online system to register, submit reports at any time and request a defence against money laundering.",
+   "browser": "Through the NCA SAR Portal, the UKFIU's recommended method. It is a secure online system to register, submit reports at any time and request a defence against money laundering.",
+   "seconds": 0.341,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-20",
+   "question": "Should a firm keep a copy of every suspicious activity report it submits?",
+   "expected": "Yes. The portal does not keep a copy once a report is submitted, so the firm should keep a copy of every report it sends, handled and stored securely.",
+   "browser": "Yes. The portal does not keep a copy once a report is submitted, so the firm should keep a copy of every report it sends, handled and stored securely.",
+   "seconds": 0.372,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-21",
+   "question": "What should a nominated officer record when deciding not to submit a SAR?",
+   "expected": "They should document the reasons for that decision, so that the firm can explain later why a report was not submitted.",
+   "browser": "They should document the reasons for that decision, so that the firm can explain later why a report was not submitted.",
+   "seconds": 0.26,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-22",
+   "question": "What is tipping off in anti-money laundering?",
+   "expected": "Tipping off is the criminal offence of disclosing that an internal or external suspicion report has been made, where the disclosure is likely to prejudice an investigation.",
+   "browser": "Tipping off is the criminal offence of disclosing that an internal or external suspicion report has been made, where the disclosure is likely to prejudice an investigation.",
+   "seconds": 0.316,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-23",
+   "question": "Can staff make tactful enquiries about an unusual transaction without tipping off?",
+   "expected": "Yes. Tactful, reasonable enquiries about the background to an unusual transaction are prudent practice, form part of customer due diligence and should not amount to tipping off.",
+   "browser": "Yes. Tactful, reasonable enquiries about the background to an unusual transaction are prudent practice, form part of customer due diligence and should not amount to tipping off.",
+   "seconds": 0.389,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-24",
+   "question": "What is a DAML in anti-money laundering?",
+   "expected": "A Defence Against Money Laundering is consent from the UKFIU, asked for by the nominated officer, before going ahead with an activity that may be a money laundering offence. If granted, it is a legal defence.",
+   "browser": "A Defence Against Money Laundering is consent from the UKFIU, asked for by the nominated officer, before going ahead with an activity that may be a money laundering offence. If granted, it is a legal defence.",
+   "seconds": 0.381,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-25",
+   "question": "How long is the notice period for a defence against money laundering?",
+   "expected": "The notice period is 7 working days, starting on the first working day after the report is submitted. The activity should not go ahead during this time.",
+   "browser": "The notice period is 7 working days, starting on the first working day after the report is submitted. The activity should not go ahead during this time.",
+   "seconds": 0.302,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-26",
+   "question": "What happens when the UKFIU refuses a DAML request?",
+   "expected": "In money laundering cases the firm must not go ahead for 31 calendar days from the refusal. This is the moratorium period, and a court can extend it.",
+   "browser": "In money laundering cases the firm must not go ahead for 31 calendar days from the refusal. This is the moratorium period, and a court can extend it.",
+   "seconds": 0.351,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-27",
+   "question": "Can a firm ask for a DAML after the transaction has already happened?",
+   "expected": "No. The UKFIU cannot give a defence after the transaction or activity has already taken place.",
+   "browser": "No. The UKFIU cannot give a defence after the transaction or activity has already taken place.",
+   "seconds": 0.267,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "SAR-28",
+   "question": "Does a granted DAML mean the UKFIU approves of the transaction?",
+   "expected": "No. It only means the firm may have a legal defence to the specific offences if it chooses to go ahead. It is not approval or encouragement.",
+   "browser": "No. It only means the firm may have a legal defence to the specific offences if it chooses to go ahead. It is not approval or encouragement.",
+   "seconds": 0.334,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-01",
+   "question": "Why does a firm have to keep anti-money laundering records?",
+   "expected": "As evidence of the work it has done to comply with the Regulations, and for use as evidence in any investigation by HMRC.",
+   "browser": "As evidence of the work it has done to comply with the Regulations, and for use as evidence in any investigation by HMRC.",
+   "seconds": 0.247,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-02",
+   "question": "What records does regulation 40 say a firm must keep?",
+   "expected": "A copy of the documents and information obtained for customer due diligence, and enough supporting records of each transaction to allow the transaction to be reconstructed.",
+   "browser": "A copy of the documents and information obtained for customer due diligence, and enough supporting records of each transaction to allow the transaction to be reconstructed.",
+   "seconds": 0.284,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-03",
+   "question": "Must records from enhanced and simplified due diligence be retained?",
+   "expected": "Yes. Copies of the documents and information obtained to satisfy due diligence requirements, including EDD and SDD, must be kept.",
+   "browser": "Yes. Copies of the documents and information obtained to satisfy due diligence requirements, including EDD and SDD, must be kept.",
+   "seconds": 0.265,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-04",
+   "question": "What supporting records of transactions must a firm retain?",
+   "expected": "Sufficient supporting records, either original documents or copies, of any transaction that is subject to customer due diligence or ongoing monitoring.",
+   "browser": "Sufficient supporting records, either original documents or copies, of any transaction that is subject to customer due diligence or ongoing monitoring.",
+   "seconds": 0.261,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-05",
+   "question": "How long does a firm have to keep customer due diligence records?",
+   "expected": "At least five years from when the firm knows, or has reasonable grounds to believe, that the business relationship has ended or the occasional transaction is complete.",
+   "browser": "At least five years from when the firm knows, or has reasonable grounds to believe, that the business relationship has ended or the occasional transaction is complete.",
+   "seconds": 0.284,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-06",
+   "question": "When does the five-year period begin for occasional transaction records?",
+   "expected": "On the date the firm knows, or has reasonable grounds to believe, that the occasional transaction is complete.",
+   "browser": "On the date the firm knows, or has reasonable grounds to believe, that the occasional transaction is complete.",
+   "seconds": 0.232,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-07",
+   "question": "When does the five-year period begin for records of a business relationship?",
+   "expected": "On the date the firm knows, or has reasonable grounds to believe, that the business relationship has come to an end.",
+   "browser": "On the date the firm knows, or has reasonable grounds to believe, that the business relationship has come to an end.",
+   "seconds": 0.259,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-08",
+   "question": "Is there a maximum period for keeping records of transactions in a business relationship?",
+   "expected": "Yes. A firm does not have to keep records of transactions within a business relationship for more than 10 years.",
+   "browser": "Yes. A firm does not have to keep records of transactions within a business relationship for more than 10 years.",
+   "seconds": 0.236,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-09",
+   "question": "What must a firm do with personal data after the retention period ends?",
+   "expected": "It must delete personal data obtained for the Regulations, unless a law or court proceedings require it to be kept, the person has consented, or it is needed for legal proceedings.",
+   "browser": "It must delete personal data obtained for the Regulations, unless a law or court proceedings require it to be kept, the person has consented, or it is needed for legal proceedings.",
+   "seconds": 0.316,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-10",
+   "question": "When can a firm keep personal data beyond the five-year period?",
+   "expected": "When a law or court proceedings require it, when the data subject has consented, or when the firm has reasonable grounds to believe it is needed for legal proceedings.",
+   "browser": "When a law or court proceedings require it, when the data subject has consented, or when the firm has reasonable grounds to believe it is needed for legal proceedings.",
+   "seconds": 0.303,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-11",
+   "question": "What counts as a copy under the record keeping rules?",
+   "expected": "A copy of the original document that would be admissible as evidence of the original document in court proceedings.",
+   "browser": "A copy of the original document that would be admissible as evidence of the original document in court proceedings.",
+   "seconds": 0.227,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-12",
+   "question": "Who is responsible for record keeping if a third party holds the records?",
+   "expected": "The firm is. It is ultimately the firm's responsibility to meet its record keeping obligations, so it must make sure the third party keeps the records properly.",
+   "browser": "The firm is. It is ultimately the firm's responsibility to meet its record keeping obligations, so it must make sure the third party keeps the records properly.",
+   "seconds": 0.333,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-13",
+   "question": "Does a firm that is relied on by another firm have to keep records?",
+   "expected": "Yes. A firm that is relied on for customer due diligence must keep the due diligence and transaction records for the same period.",
+   "browser": "Yes. A firm that is relied on for customer due diligence must keep the due diligence and transaction records for the same period.",
+   "seconds": 0.248,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-14",
+   "question": "What must a relied-on firm do when asked for customer due diligence information?",
+   "expected": "If asked within the record period, it must immediately make available what it knows about the customer and beneficial owner, and forward copies of identification and verification documents.",
+   "browser": "If asked within the record period, it must immediately make available what it knows about the customer and beneficial owner, and forward copies of identification and verification documents.",
+   "seconds": 0.322,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-15",
+   "question": "Do group companies need to hold duplicate copies of customer identity documents?",
+   "expected": "No. If documents are held in one part of a group they need not be held again in another, but they must be accessible to the nominated officer, the compliance officer and HMRC.",
+   "browser": "No. If documents are held in one part of a group they need not be held again in another, but they must be accessible to the nominated officer, the compliance officer and HMRC.",
+   "seconds": 0.328,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-16",
+   "question": "What must a UK firm make sure of if its records are held outside the UK?",
+   "expected": "The UK business must make sure the records meet UK requirements and are readily available when HMRC asks for them.",
+   "browser": "The UK business must make sure the records meet UK requirements and are readily available when HMRC asks for them.",
+   "seconds": 0.259,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-17",
+   "question": "How should a firm protect its records during a merger or change of systems?",
+   "expected": "It must keep meeting its record keeping obligations when changing computer systems or storage, and be able to retrieve records without undue delay.",
+   "browser": "It must keep meeting its record keeping obligations when changing computer systems or storage, and be able to retrieve records without undue delay.",
+   "seconds": 0.337,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-18",
+   "question": "What other records must a firm keep apart from customer and transaction records?",
+   "expected": "Its risk assessment, its policies, controls and procedures and changes to them, actions under internal and external reporting, and the measures taken for training.",
+   "browser": "Its risk assessment, its policies, controls and procedures and changes to them, actions under internal and external reporting, and the measures taken for training.",
+   "seconds": 0.288,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-19",
+   "question": "How long should a firm keep records of internal and external suspicion reports?",
+   "expected": "Records of all internal and external reports should be kept for at least five years from the date the report was made.",
+   "browser": "Records of all internal and external reports should be kept for at least five years from the date the report was made.",
+   "seconds": 0.276,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-20",
+   "question": "What should a firm record when the nominated officer considers a case but makes no report?",
+   "expected": "A record of the other material that was considered when the nominated officer looked at possible money laundering but did not make a report to the National Crime Agency.",
+   "browser": "A record of the other material that was considered when the nominated officer looked at possible money laundering but did not make a report to the National Crime Agency.",
+   "seconds": 0.293,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-21",
+   "question": "What records relating to compliance monitoring should a firm keep?",
+   "expected": "Reports by the nominated officer or compliance officer to senior management, and records of how those reports were considered and any action taken.",
+   "browser": "Reports by the nominated officer or compliance officer to senior management, and records of how those reports were considered and any action taken.",
+   "seconds": 0.234,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-22",
+   "question": "What must a firm record about its policies, controls and procedures?",
+   "expected": "A written record of its policies, controls and procedures, any changes made after a review, and the steps taken to communicate them within the business.",
+   "browser": "A written record of its policies, controls and procedures, any changes made after a review, and the steps taken to communicate them within the business.",
+   "seconds": 0.268,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-23",
+   "question": "How long should a firm keep records of changes to its policies, controls and procedures?",
+   "expected": "HMRC says records of any changes to the policies, controls and procedures should be kept for five years.",
+   "browser": "HMRC says records of any changes to the policies, controls and procedures should be kept for five years.",
+   "seconds": 0.237,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "RK-24",
+   "question": "Must a firm have systems to tell investigators whether a person was a customer?",
+   "expected": "Yes. A firm must have systems to respond fully and rapidly to enquiries from police and accredited financial investigators about any business relationship in the past five years.",
+   "browser": "Yes. A firm must have systems to respond fully and rapidly to enquiries from police and accredited financial investigators about any business relationship in the past five years.",
+   "seconds": 0.344,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-01",
+   "question": "What anti-money laundering training must a firm provide?",
+   "expected": "It must make relevant employees aware of the law on money laundering, terrorist financing and data protection, and regularly train them to recognise and deal with suspicious transactions.",
+   "browser": "It must make relevant employees aware of the law on money laundering, terrorist financing and data protection, and regularly train them to recognise and deal with suspicious transactions.",
+   "seconds": 0.296,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-02",
+   "question": "Who is required to receive anti-money laundering training?",
+   "expected": "Relevant employees, and any agents the firm uses whose work is of the same kind.",
+   "browser": "Relevant employees, and any agents the firm uses whose work is of the same kind.",
+   "seconds": 0.2,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-03",
+   "question": "Who counts as a relevant employee under the Regulations?",
+   "expected": "An employee whose work is relevant to the firm's compliance with the Regulations, or who can help identify, reduce, prevent or detect money laundering or terrorist financing.",
+   "browser": "An employee whose work is relevant to the firm's compliance with the Regulations, or who can help identify, reduce, prevent or detect money laundering or terrorist financing.",
+   "seconds": 0.294,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-04",
+   "question": "Does seniority matter for being a relevant employee?",
+   "expected": "No. The definition applies regardless of seniority and covers administrative, operational, customer-facing, supervisory and compliance roles.",
+   "browser": "No. The definition applies regardless of seniority and covers administrative, operational, customer-facing, supervisory and compliance roles.",
+   "seconds": 0.285,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-05",
+   "question": "What topics should anti-money laundering training cover?",
+   "expected": "HMRC recommends the Regulations, HMRC guidance, the money laundering risks to the business, the vulnerabilities of its products, services and channels, and its own policies and procedures.",
+   "browser": "HMRC recommends the Regulations, HMRC guidance, the money laundering risks to the business, the vulnerabilities of its products, services and channels, and its own policies and procedures.",
+   "seconds": 0.311,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-06",
+   "question": "What must a firm take into account when deciding its training?",
+   "expected": "It must take account of the nature and size of its business and the nature and extent of the money laundering and terrorist financing risks it faces.",
+   "browser": "It must take account of the nature and size of its business and the nature and extent of the money laundering and terrorist financing risks it faces.",
+   "seconds": 0.256,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-07",
+   "question": "When should new staff receive anti-money laundering training?",
+   "expected": "Relevant employees should be trained at the start of their employment, and agents at the time of onboarding.",
+   "browser": "Relevant employees should be trained at the start of their employment, and agents at the time of onboarding.",
+   "seconds": 0.24,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-08",
+   "question": "How often should anti-money laundering training take place?",
+   "expected": "HMRC expects training to be delivered at least annually as a minimum, with higher-risk businesses training more often.",
+   "browser": "HMRC expects training to be delivered at least annually as a minimum, with higher-risk businesses training more often.",
+   "seconds": 0.239,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-09",
+   "question": "When should a firm refresh its training before the usual time?",
+   "expected": "When competency issues appear, new risks are identified, the Regulations or internal policies change, employees change roles, or new products or channels are introduced.",
+   "browser": "When competency issues appear, new risks are identified, the Regulations or internal policies change, employees change roles, or new products or channels are introduced.",
+   "seconds": 0.312,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-10",
+   "question": "How can a firm deliver anti-money laundering training?",
+   "expected": "Through a mix of approaches, such as online learning modules, classroom or workshop training, and training videos.",
+   "browser": "Through a mix of approaches, such as online learning modules, classroom or workshop training, and training videos.",
+   "seconds": 0.295,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-11",
+   "question": "Is a procedures manual enough to meet the training duty?",
+   "expected": "Not usually. Manuals and internal guidance notes are useful to refer to and can supplement training, but they are not generally written as training material.",
+   "browser": "Not usually. Manuals and internal guidance notes are useful to refer to and can supplement training, but they are not generally written as training material.",
+   "seconds": 0.3,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-12",
+   "question": "Can a firm use an external provider for anti-money laundering training?",
+   "expected": "Yes, but the firm remains responsible for meeting its training duties and should make sure the training is comprehensive, relevant and tailored to its business.",
+   "browser": "Yes, but the firm remains responsible for meeting its training duties and should make sure the training is comprehensive, relevant and tailored to its business.",
+   "seconds": 0.323,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-13",
+   "question": "What record of anti-money laundering training must a firm keep?",
+   "expected": "A written record of the measures taken to meet its training duties, in particular the training given to relevant employees and agents.",
+   "browser": "A written record of the measures taken to meet its training duties, in particular the training given to relevant employees and agents.",
+   "seconds": 0.232,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-14",
+   "question": "What information should a firm's training record contain?",
+   "expected": "HMRC expects it to show who received training, the date it was given, its content and format, and any assessment of its effectiveness.",
+   "browser": "HMRC expects it to show who received training, the date it was given, its content and format, and any assessment of its effectiveness.",
+   "seconds": 0.262,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-15",
+   "question": "Does a firm have to give its training record to HMRC?",
+   "expected": "Yes. The training record must be provided to HMRC on request in any compliance check.",
+   "browser": "Yes. The training record must be provided to HMRC on request in any compliance check.",
+   "seconds": 0.178,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-16",
+   "question": "Why should all staff be trained on the Proceeds of Crime Act and the Terrorism Act?",
+   "expected": "Because under them individual staff face criminal penalties if they are involved in money laundering or terrorist financing, or if they fail to report their knowledge or suspicion.",
+   "browser": "Because under them individual staff face criminal penalties if they are involved in money laundering or terrorist financing, or if they fail to report their knowledge or suspicion.",
+   "seconds": 0.309,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-17",
+   "question": "Do all staff need to know who the nominated officer is?",
+   "expected": "All staff, not just relevant employees, must be made aware of who the nominated officer is and what they do, and of any compliance officer.",
+   "browser": "All staff, not just relevant employees, must be made aware of who the nominated officer is and what they do, and of any compliance officer.",
+   "seconds": 0.258,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-18",
+   "question": "What should all staff know about reporting suspicions of money laundering?",
+   "expected": "How and when to make internal disclosures to the nominated officer, how to report suspicious activity externally through SARs, and how to avoid tipping off.",
+   "browser": "How and when to make internal disclosures to the nominated officer, how to report suspicious activity externally through SARs, and how to avoid tipping off.",
+   "seconds": 0.286,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-19",
+   "question": "What training should overseas staff of a UK business receive?",
+   "expected": "They must be trained on, and follow, the policies of the UK business, and should also meet any local training requirements where they work.",
+   "browser": "They must be trained on, and follow, the policies of the UK business, and should also meet any local training requirements where they work.",
+   "seconds": 0.268,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-20",
+   "question": "What is employee screening under the Money Laundering Regulations?",
+   "expected": "An assessment of a relevant employee's skills, knowledge and expertise to carry out their job effectively, and of their conduct and integrity.",
+   "browser": "An assessment of a relevant employee's skills, knowledge and expertise to carry out their job effectively, and of their conduct and integrity.",
+   "seconds": 0.325,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-21",
+   "question": "When does a firm need to screen its relevant employees?",
+   "expected": "Where appropriate to the size and nature of the business, both before they are appointed and during their appointment.",
+   "browser": "Where appropriate to the size and nature of the business, both before they are appointed and during their appointment.",
+   "seconds": 0.227,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-22",
+   "question": "Why is training important for compliance with the Regulations?",
+   "expected": "Well-trained staff understand the risks, spot activity that may indicate suspicion and correctly apply the firm's policies, which is crucial to managing money laundering risk.",
+   "browser": "Well-trained staff understand the risks, spot activity that may indicate suspicion and correctly apply the firm's policies, which is crucial to managing money laundering risk.",
+   "seconds": 0.331,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-23",
+   "question": "Does re-showing the same training video produce good results?",
+   "expected": "Not always. Videos may encourage interest, but re-showing the same video may produce diminishing results.",
+   "browser": "Not always. Videos may encourage interest, but re-showing the same video may produce diminishing results.",
+   "seconds": 0.365,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-24",
+   "question": "What type of training does HMRC recommend for higher-risk businesses?",
+   "expected": "Focused classroom or workshop-based training is recommended for higher-risk businesses.",
+   "browser": "Focused classroom or workshop-based training is recommended for higher-risk businesses.",
+   "seconds": 0.25,
+   "same": true
+  },
+  {
+   "set": "check",
+   "id": "TRN-25",
+   "question": "Does a firm have to train staff to recognise suspicious transactions?",
+   "expected": "Yes. Relevant employees must regularly be given training in how to recognise and deal with transactions and other activities that may be related to money laundering.",
+   "browser": "Yes. Relevant employees must regularly be given training in how to recognise and deal with transactions and other activities that may be related to money laundering.",
+   "seconds": 0.289,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F01",
+   "question": "In plain terms, what is customer due diligence about?",
+   "expected": "No. The extent of the measures must reflect the firm's risk assessment and the level of risk in the particular case, so it may differ from case to case.",
+   "browser": "No. The extent of the measures must reflect the firm's risk assessment and the level of risk in the particular case, so it may differ from case to case.",
+   "seconds": 0.285,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F02",
+   "question": "Name the situations in which a firm must carry out customer due diligence.",
+   "expected": "Yes. A firm must be able to demonstrate to its supervisory authority that the extent of its customer due diligence measures is appropriate to the risks of money laundering and terrorist financing.",
+   "browser": "Yes. A firm must be able to demonstrate to its supervisory authority that the extent of its customer due diligence measures is appropriate to the risks of money laundering and terrorist financing.",
+   "seconds": 0.325,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F03",
+   "question": "What three things does customer due diligence require a firm to do?",
+   "expected": "The firm must identify the customer, verify the customer's identity, and assess the purpose and intended nature of the business relationship or occasional transaction.",
+   "browser": "The firm must identify the customer, verify the customer's identity, and assess the purpose and intended nature of the business relationship or occasional transaction.",
+   "seconds": 0.261,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F04",
+   "question": "Which basic personal details identify an individual customer?",
+   "expected": "As a minimum, a firm should obtain the individual's full name, date of birth and residential address.",
+   "browser": "As a minimum, a firm should obtain the individual's full name, date of birth and residential address.",
+   "seconds": 0.24,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F05",
+   "question": "Could a passport or driving licence be used to verify someone's identity?",
+   "expected": "Identity can be verified with a government-issued photo document, such as a valid passport, a photocard driving licence or a national identity card.",
+   "browser": "Identity can be verified with a government-issued photo document, such as a valid passport, a photocard driving licence or a national identity card.",
+   "seconds": 0.384,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F06",
+   "question": "Should a firm verify identity before or after opening the relationship?",
+   "expected": "Only if this is necessary not to interrupt the normal conduct of business and there is little risk of money laundering or terrorist financing. Verification must then be completed as soon as practicable.",
+   "browser": "Only if this is necessary not to interrupt the normal conduct of business and there is little risk of money laundering or terrorist financing. Verification must then be completed as soon as practicable.",
+   "seconds": 0.373,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F07",
+   "question": "If customer due diligence cannot be completed, can the firm still go ahead?",
+   "expected": "The firm must not carry out a transaction or establish a business relationship with the customer, must end any existing business relationship, and must consider making a suspicious activity report.",
+   "browser": "The firm must not carry out a transaction or establish a business relationship with the customer, must end any existing business relationship, and must consider making a suspicious activity report.",
+   "seconds": 0.298,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F08",
+   "question": "What turns contact with a customer into a business relationship?",
+   "expected": "Ongoing monitoring means continuing to monitor a business relationship after it is established and for its duration, so that the firm knows its transactions match what it knows about the customer.",
+   "browser": "Ongoing monitoring means continuing to monitor a business relationship after it is established and for its duration, so that the firm knows its transactions match what it knows about the customer.",
+   "seconds": 0.306,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F09",
+   "question": "What amount brings an occasional transaction into customer due diligence?",
+   "expected": "Most firms must apply customer due diligence to an occasional transaction of £12,000 or more. Some sectors, such as high value dealers and casinos, have their own thresholds.",
+   "browser": "Most firms must apply customer due diligence to an occasional transaction of £12,000 or more. Some sectors, such as high value dealers and casinos, have their own thresholds.",
+   "seconds": 0.309,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F10",
+   "question": "Over what amount does a transfer of funds require customer due diligence?",
+   "expected": "A firm must apply customer due diligence to an occasional transaction that is a transfer of funds exceeding £800.",
+   "browser": "A firm must apply customer due diligence to an occasional transaction that is a transfer of funds exceeding £800.",
+   "seconds": 0.218,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F11",
+   "question": "Can a customer avoid the threshold by making several linked payments?",
+   "expected": "Yes. The threshold can be reached in a single operation or in several operations that appear to be linked, so linked transactions are counted together.",
+   "browser": "Yes. The threshold can be reached in a single operation or in several operations that appear to be linked, so linked transactions are counted together.",
+   "seconds": 0.318,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F12",
+   "question": "What shareholding makes someone a beneficial owner of a company?",
+   "expected": "For a company, a beneficial owner is an individual who ultimately owns or controls more than 25% of the shares or voting rights, or who otherwise exercises ultimate control over its management.",
+   "browser": "For a company, a beneficial owner is an individual who ultimately owns or controls more than 25% of the shares or voting rights, or who otherwise exercises ultimate control over its management.",
+   "seconds": 0.381,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F13",
+   "question": "Which details of a corporate customer must be obtained and verified?",
+   "expected": "The firm must obtain and verify the company's name, its company number or other registration number, and the address of its registered office and, if different, its principal place of business.",
+   "browser": "The firm must obtain and verify the company's name, its company number or other registration number, and the address of its registered office and, if different, its principal place of business.",
+   "seconds": 0.313,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F14",
+   "question": "Who can be treated as beneficial owner when the real one cannot be identified?",
+   "expected": "If the firm has exhausted all possible means of identifying the beneficial owner, it may treat the senior person responsible for managing the company as the beneficial owner. It must keep written records of the actions it took.",
+   "browser": "If the firm has exhausted all possible means of identifying the beneficial owner, it may treat the senior person responsible for managing the company as the beneficial owner. It must keep written records of the actions it took.",
+   "seconds": 0.392,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F15",
+   "question": "Is a Companies House search alone enough to confirm a beneficial owner?",
+   "expected": "No. A firm does not meet its duty to identify and verify the beneficial owner by relying solely on information held by the registrar of companies.",
+   "browser": "No. A firm does not meet its duty to identify and verify the beneficial owner by relying solely on information held by the registrar of companies.",
+   "seconds": 0.315,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F16",
+   "question": "How should a firm check a person who says they act for a customer?",
+   "expected": "The firm must verify that the person is authorised to act on the customer's behalf, identify the person, and verify the person's identity from a reliable and independent source.",
+   "browser": "The firm must verify that the person is authorised to act on the customer's behalf, identify the person, and verify the person's identity from a reliable and independent source.",
+   "seconds": 0.328,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F17",
+   "question": "If a firm relies on another firm's due diligence, who is responsible for failures?",
+   "expected": "Yes. A firm that is relied on for customer due diligence must keep the due diligence and transaction records for the same period.",
+   "browser": "Yes. A firm that is relied on for customer due diligence must keep the due diligence and transaction records for the same period.",
+   "seconds": 0.272,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F18",
+   "question": "In plain terms, what is enhanced due diligence?",
+   "expected": "A firm must apply enhanced due diligence in any case identified as high risk, in dealings with a person established in a FATF call for action country, where the customer is a PEP, and for unusual transactions.",
+   "browser": "A firm must apply enhanced due diligence in any case identified as high risk, in dealings with a person established in a FATF call for action country, where the customer is a PEP, and for unusual transactions.",
+   "seconds": 0.319,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F19",
+   "question": "Name the situations in which enhanced due diligence must be applied.",
+   "expected": "A firm must apply enhanced due diligence in any case identified as high risk, in dealings with a person established in a FATF call for action country, where the customer is a PEP, and for unusual transactions.",
+   "browser": "A firm must apply enhanced due diligence in any case identified as high risk, in dealings with a person established in a FATF call for action country, where the customer is a PEP, and for unusual transactions.",
+   "seconds": 0.33,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F20",
+   "question": "Does applying enhanced due diligence mean normal checks can be skipped?",
+   "expected": "No. Tactful, reasonable enquiries about the background to an unusual transaction are prudent practice, form part of customer due diligence and should not amount to tipping off.",
+   "browser": "No. Tactful, reasonable enquiries about the background to an unusual transaction are prudent practice, form part of customer due diligence and should not amount to tipping off.",
+   "seconds": 0.376,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F21",
+   "question": "Which extra measures apply to a customer from a FATF call for action country?",
+   "expected": "The firm must obtain additional information on the customer, the beneficial owner and the nature of the relationship, obtain information on the source of funds and source of wealth, get senior management approval, and conduct enhanced monitoring.",
+   "browser": "The firm must obtain additional information on the customer, the beneficial owner and the nature of the relationship, obtain information on the source of funds and source of wealth, get senior management approval, and conduct enhanced monitoring.",
+   "seconds": 0.353,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F22",
+   "question": "How do you decide which country a customer is established in?",
+   "expected": "A legal person is established in a country if it is incorporated there or has its principal place of business there. An individual is established in a country if they are resident there.",
+   "browser": "A legal person is established in a country if it is incorporated there or has its principal place of business there. An individual is established in a country if they are resident there.",
+   "seconds": 0.318,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F23",
+   "question": "Which unusual patterns of transactions call for enhanced due diligence?",
+   "expected": "Enhanced due diligence is required where a transaction is unusually complex or unusually large, where there is an unusual pattern of transactions, or where the transactions have no apparent economic or legal purpose.",
+   "browser": "Enhanced due diligence is required where a transaction is unusually complex or unusually large, where there is an unusual pattern of transactions, or where the transactions have no apparent economic or legal purpose.",
+   "seconds": 0.335,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F24",
+   "question": "How should a firm look into a transaction that is unusually large?",
+   "expected": "The firm must, as far as reasonably possible, examine the background and purpose of the transaction, and increase its monitoring of the business relationship to decide whether the transaction or the relationship appears suspicious.",
+   "browser": "The firm must, as far as reasonably possible, examine the background and purpose of the transaction, and increase its monitoring of the business relationship to decide whether the transaction or the relationship appears suspicious.",
+   "seconds": 0.35,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F25",
+   "question": "A customer used stolen ID and the firm wants to continue. What applies?",
+   "expected": "The firm must apply enhanced due diligence if it discovers that a customer has provided false or stolen identification documents or information and it proposes to continue to deal with that customer.",
+   "browser": "The firm must apply enhanced due diligence if it discovers that a customer has provided false or stolen identification documents or information and it proposes to continue to deal with that customer.",
+   "seconds": 0.354,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F26",
+   "question": "Could nominee shareholders or a cash intensive business indicate high risk?",
+   "expected": "Yes. HMRC lists a change in the size, frequency or pattern of a customer's transactions since the relationship began as a possible sign of suspicious activity.",
+   "browser": "Yes. HMRC lists a change in the size, frequency or pattern of a customer's transactions since the relationship began as a possible sign of suspicious activity.",
+   "seconds": 0.327,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F27",
+   "question": "Could private banking or anonymous products indicate high risk?",
+   "expected": "Product and service risk factors include private banking, products that might favour anonymity, non-face-to-face business without safeguards, and payments received from unknown or unassociated third parties.",
+   "browser": "Product and service risk factors include private banking, products that might favour anonymity, non-face-to-face business without safeguards, and payments received from unknown or unassociated third parties.",
+   "seconds": 0.398,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F28",
+   "question": "If a customer has one risk factor, are they automatically high risk?",
+   "expected": "No. The presence of one or more risk factors may not always indicate that there is a high risk of money laundering or terrorist financing in a particular situation.",
+   "browser": "No. The presence of one or more risk factors may not always indicate that there is a high risk of money laundering or terrorist financing in a particular situation.",
+   "seconds": 0.33,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F29",
+   "question": "In plain terms, what is a customer's source of funds?",
+   "expected": "Yes. The firm must take adequate measures to establish the source of wealth and the source of funds involved in the business relationship or transactions with the PEP.",
+   "browser": "Yes. The firm must take adequate measures to establish the source of wealth and the source of funds involved in the business relationship or transactions with the PEP.",
+   "seconds": 0.288,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F30",
+   "question": "In plain terms, what is a customer's source of wealth?",
+   "expected": "No. The firm does not have to account for all of a customer's assets, but it should build a rationale for why the customer has such wealth and gain assurance that it was obtained through legal means.",
+   "browser": "No. The firm does not have to account for all of a customer's assets, but it should build a rationale for why the customer has such wealth and gain assurance that it was obtained through legal means.",
+   "seconds": 0.375,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F31",
+   "question": "Explain source of funds and source of wealth and how they differ.",
+   "expected": "Source of funds is about the money used in a specific transaction or business relationship. Source of wealth is about how the customer built up their total assets.",
+   "browser": "Source of funds is about the money used in a specific transaction or business relationship. Source of wealth is about how the customer built up their total assets.",
+   "seconds": 0.295,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F32",
+   "question": "Funds came from a UK bank account. Is that enough to know their source?",
+   "expected": "No. It is not enough to know that the money came from a UK bank account. The firm should understand how and from where the customer got the money for the transaction.",
+   "browser": "No. It is not enough to know that the money came from a UK bank account. The firm should understand how and from where the customer got the money for the transaction.",
+   "seconds": 0.327,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F33",
+   "question": "Which kinds of bank statement can evidence source of funds?",
+   "expected": "Source of funds may be evidenced by, for example, bank statements that show sufficient and regular credits, or that show gifted funds matching the amount described by the customer.",
+   "browser": "Source of funds may be evidenced by, for example, bank statements that show sufficient and regular credits, or that show gifted funds matching the amount described by the customer.",
+   "seconds": 0.34,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F34",
+   "question": "Does a source of wealth check have to cover every asset the customer owns?",
+   "expected": "No. The firm does not have to account for all of a customer's assets, but it should build a rationale for why the customer has such wealth and gain assurance that it was obtained through legal means.",
+   "browser": "No. The firm does not have to account for all of a customer's assets, but it should build a rationale for why the customer has such wealth and gain assurance that it was obtained through legal means.",
+   "seconds": 0.385,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F35",
+   "question": "In plain terms, who is a politically exposed person?",
+   "expected": "A politically exposed person, or PEP, is an individual who is entrusted with prominent public functions, other than as a middle-ranking or more junior official.",
+   "browser": "A politically exposed person, or PEP, is an individual who is entrusted with prominent public functions, other than as a middle-ranking or more junior official.",
+   "seconds": 0.341,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F36",
+   "question": "Is an ambassador or a government minister a PEP?",
+   "expected": "No. Members of parliament and of devolved administrations are PEPs, but this does not include members of local government in the UK.",
+   "browser": "No. Members of parliament and of devolved administrations are PEPs, but this does not include members of local government in the UK.",
+   "seconds": 0.301,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F37",
+   "question": "Why do PEPs present a higher risk of money laundering?",
+   "expected": "PEPs may present a high risk of money laundering because of their prominent public functions, which can make them a target for bribery and corruption attempts. This is not a suggestion that a PEP is corrupt.",
+   "browser": "PEPs may present a high risk of money laundering because of their prominent public functions, which can make them a target for bribery and corruption attempts. This is not a suggestion that a PEP is corrupt.",
+   "seconds": 0.394,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F38",
+   "question": "Are a PEP's children and parents treated as family members?",
+   "expected": "No. Once the PEP is no longer entrusted with a prominent public function, the firm is no longer required to apply the PEP measures to that PEP's family members or known close associates.",
+   "browser": "No. Once the PEP is no longer entrusted with a prominent public function, the firm is no longer required to apply the PEP measures to that PEP's family members or known close associates.",
+   "seconds": 0.389,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F39",
+   "question": "Is a business partner who jointly owns a company with a PEP a close associate?",
+   "expected": "No. A firm should identify when a PEP is a beneficial owner of a corporate body and take appropriate measures based on its risk assessment, but this does not make the legal entity or its other beneficial owners PEPs.",
+   "browser": "No. A firm should identify when a PEP is a beneficial owner of a corporate body and take appropriate measures based on its risk assessment, but this does not make the legal entity or its other beneficial owners PEPs.",
+   "seconds": 0.361,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F40",
+   "question": "Should enhanced due diligence also cover a PEP's spouse?",
+   "expected": "Yes. Enhanced due diligence must be applied to a PEP and also to a family member or known close associate of a PEP.",
+   "browser": "Yes. Enhanced due diligence must be applied to a PEP and also to a family member or known close associate of a PEP.",
+   "seconds": 0.254,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F41",
+   "question": "What is the difference between a domestic PEP and a non-domestic PEP?",
+   "expected": "A domestic PEP is a politically exposed person entrusted with prominent public functions by the United Kingdom. A non-domestic PEP is any PEP who is not a domestic PEP.",
+   "browser": "A domestic PEP is a politically exposed person entrusted with prominent public functions by the United Kingdom. A non-domestic PEP is any PEP who is not a domestic PEP.",
+   "seconds": 0.371,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F42",
+   "question": "Should a UK PEP get the same level of enhanced due diligence as a foreign PEP?",
+   "expected": "Yes, as a starting point. A domestic PEP is assessed as presenting a lower level of risk than a non-domestic PEP, and if no enhanced risk factors are present, less enhanced due diligence is applied.",
+   "browser": "Yes, as a starting point. A domestic PEP is assessed as presenting a lower level of risk than a non-domestic PEP, and if no enhanced risk factors are present, less enhanced due diligence is applied.",
+   "seconds": 0.403,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F43",
+   "question": "Which three extra measures apply to a business relationship with a PEP?",
+   "expected": "The firm must have approval from senior management, take adequate measures to establish the source of wealth and source of funds, and conduct enhanced ongoing monitoring of the business relationship.",
+   "browser": "The firm must have approval from senior management, take adequate measures to establish the source of wealth and source of funds, and conduct enhanced ongoing monitoring of the business relationship.",
+   "seconds": 0.305,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F44",
+   "question": "Can a business relationship with a PEP be opened without senior management approval?",
+   "expected": "Senior management must approve establishing or continuing a business relationship with a PEP, or with a family member or known close associate of a PEP.",
+   "browser": "Senior management must approve establishing or continuing a business relationship with a PEP, or with a family member or known close associate of a PEP.",
+   "seconds": 0.3,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F45",
+   "question": "A minister left office last month. Must PEP measures still apply?",
+   "expected": "No. Once the PEP is no longer entrusted with a prominent public function, the firm is no longer required to apply the PEP measures to that PEP's family members or known close associates.",
+   "browser": "No. Once the PEP is no longer entrusted with a prominent public function, the firm is no longer required to apply the PEP measures to that PEP's family members or known close associates.",
+   "seconds": 0.373,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F46",
+   "question": "After a PEP leaves office, do their family members stay subject to PEP measures?",
+   "expected": "No. Once the PEP is no longer entrusted with a prominent public function, the firm is no longer required to apply the PEP measures to that PEP's family members or known close associates.",
+   "browser": "No. Once the PEP is no longer entrusted with a prominent public function, the firm is no longer required to apply the PEP measures to that PEP's family members or known close associates.",
+   "seconds": 0.388,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F47",
+   "question": "Name some ways a firm can find out whether a customer is a PEP.",
+   "expected": "A firm can ask the customer, search information in the public domain such as news sources and government and parliament websites, or use a commercial provider that helps to identify PEPs.",
+   "browser": "A firm can ask the customer, search information in the public domain such as news sources and government and parliament websites, or use a commercial provider that helps to identify PEPs.",
+   "seconds": 0.367,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F48",
+   "question": "Is a member of a UK local council treated as a politically exposed person?",
+   "expected": "No. Members of parliament and of devolved administrations are PEPs, but this does not include members of local government in the UK.",
+   "browser": "No. Members of parliament and of devolved administrations are PEPs, but this does not include members of local government in the UK.",
+   "seconds": 0.31,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F49",
+   "question": "Which signs would make a PEP higher risk?",
+   "expected": "A PEP may be higher risk if they are from or connected to a country with high levels of corruption, or if their lifestyle or wealth does not match what is known of their income source.",
+   "browser": "A PEP may be higher risk if they are from or connected to a country with high levels of corruption, or if their lifestyle or wealth does not match what is known of their income source.",
+   "seconds": 0.324,
+   "same": true
+  },
+  {
+   "set": "final",
+   "id": "F50",
+   "question": "Does a PEP owning shares in a company make the company itself a PEP?",
+   "expected": "No. A firm should identify when a PEP is a beneficial owner of a corporate body and take appropriate measures based on its risk assessment, but this does not make the legal entity or its other beneficial owners PEPs.",
+   "browser": "No. A firm should identify when a PEP is a beneficial owner of a corporate body and take appropriate measures based on its risk assessment, but this does not make the legal entity or its other beneficial owners PEPs.",
+   "seconds": 0.362,
+   "same": true
+  },
+  {
+   "set": "topic check",
+   "id": "T1",
+   "question": "What is the weather in London today?",
+   "expected": "I only cover the core anti-money laundering duties of a UK firm, such as customer due diligence and suspicious activity reports. Please ask about one of those.",
+   "browser": "I only cover the core anti-money laundering duties of a UK firm, such as customer due diligence and suspicious activity reports. Please ask about one of those.",
+   "seconds": 0.0,
+   "same": true
+  },
+  {
+   "set": "topic check",
+   "id": "T2",
+   "question": "What is the capital of France?",
+   "expected": "I only cover the core anti-money laundering duties of a UK firm, such as customer due diligence and suspicious activity reports. Please ask about one of those.",
+   "browser": "I only cover the core anti-money laundering duties of a UK firm, such as customer due diligence and suspicious activity reports. Please ask about one of those.",
+   "seconds": 0.0,
+   "same": true
+  },
+  {
+   "set": "topic check",
+   "id": "T3",
+   "question": "How tall is Mount Everest?",
+   "expected": "I only cover the core anti-money laundering duties of a UK firm, such as customer due diligence and suspicious activity reports. Please ask about one of those.",
+   "browser": "I only cover the core anti-money laundering duties of a UK firm, such as customer due diligence and suspicious activity reports. Please ask about one of those.",
+   "seconds": 0,
+   "same": true
+  },
+  {
+   "set": "topic check",
+   "id": "T4",
+   "question": "Tell me a joke about cats.",
+   "expected": "I only cover the core anti-money laundering duties of a UK firm, such as customer due diligence and suspicious activity reports. Please ask about one of those.",
+   "browser": "I only cover the core anti-money laundering duties of a UK firm, such as customer due diligence and suspicious activity reports. Please ask about one of those.",
+   "seconds": 0.0,
+   "same": true
+  }
+ ]
+}

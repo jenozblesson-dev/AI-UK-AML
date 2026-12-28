@@ -1,0 +1,72 @@
+{
+  "stage": "2, practice",
+  "round": 2,
+  "finished": "2026-12-27 09:31",
+  "computer": "Laptop",
+  "device": "NVIDIA GeForce GTX 1650",
+  "pytorch": "2.14.1+cu126",
+  "parameters": 5316608,
+  "started_from": "uk-aml\\runs\\stage-1\\best.pt",
+  "learned_lines": 1447,
+  "held_back_lines": 203,
+  "steps": 6000,
+  "minutes": 28.36,
+  "stop_reason": "step limit reached",
+  "best_step": 5000,
+  "best_held_back_loss": 0.041,
+  "peak_graphics_memory_gb": 0.411,
+  "example_answers": [
+    {
+      "question": "What is customer due diligence?",
+      "answer": "Customer due diligence, or CDD, is the set of checks a firm must do on its customers and, where applicable, their beneficial owners. It is sometimes called know your customer."
+    },
+    {
+      "question": "What is tipping off?",
+      "answer": "Tipping off is the criminal offence of disclosing that an internal or external suspicion report has been made, where the disclosure is likely to prejudice an investigation."
+    },
+    {
+      "question": "How long must customer due diligence records be kept?",
+      "answer": "At least five years from when the firm knows, or has reasonable grounds to believe, that the business relationship has ended or the occasional transaction is complete."
+    }
+  ],
+  "settings": {
+    "_about": "All working numbers of UK AML in one place (UK-MOD-03). Starting values from the specification (C13, C22). Change a value here, never in the code.",
+    "random_seed": 1337,
+    "word_pieces": 2000,
+    "max_question_characters": 200,
+    "max_answer_characters": 300,
+    "model": {
+      "layers": 6,
+      "attention_heads": 8,
+      "width": 256,
+      "context_pieces": 256,
+      "dropout": 0.1
+    },
+    "parameter_limits": {
+      "lowest": 4000000,
+      "highest": 6000000
+    },
+    "stage_1_reading": {
+      "batch_size": 32,
+      "learning_rate": 0.0006,
+      "max_steps": 20000,
+      "warmup_steps": 200,
+      "weight_decay": 0.1,
+      "check_batches": 20,
+      "held_back_share": 0.1
+    },
+    "stage_2_practice": {
+      "batch_size": 32,
+      "learning_rate": 0.0002,
+      "max_steps": 6000,
+      "warmup_steps": 100,
+      "weight_decay": 0.1,
+      "held_back_wording": "P8"
+    },
+    "time_limit_minutes_per_stage": 120,
+    "graphics_memory_limit_gb": 3.5,
+    "save_every_steps": 250,
+    "answer_time_limit_seconds": 10
+  },
+  "note": "Copied from the laptop's run record; example answers were reported word for word the same as round 1's, settings unchanged."
+}

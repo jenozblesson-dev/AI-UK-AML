@@ -1,0 +1,207 @@
+Skip to main content 
+ Skip to navigation 
+ legislation.gov.uk 
+ https://www.nationalarchives.gov.uk Cymraeg 
+ Home 
+ Explore our collections 
+ Research tools 
+ Help and guidance 
+ What's new 
+ About us 
+ Search Legislation 
+ Search Legislation
+ Title: (or keywords in the title) 
+ Year: 
+ Number: 
+ Type: All UK Legislation (excluding originating from the EU) -------------------------------------------- All Legislation (including originating from EU) -------------------------------------------- All Legislation originating from the EU that is amended by the UK -------------------------------------------- All Primary Legislation UK Public General Acts UK Local Acts UK Private and Personal Acts Acts of the Scottish Parliament Acts of Senedd Cymru Acts of the National Assembly for Wales Measures of the National Assembly for Wales Church Measures Acts of the Northern Ireland Assembly Acts of the Old Scottish Parliament Acts of the English Parliament Acts of the Old Irish Parliament Acts of the Parliament of Great Britain Local Acts of the Parliament of Great Britain Private and Personal Acts of the Parliament of Great Britain Northern Ireland Orders in Council Measures of the Northern Ireland Assembly Acts of the Northern Ireland Parliament -------------------------------------------- All Secondary Legislation UK Statutory Instruments Welsh Statutory Instruments Scottish Statutory Instruments Northern Ireland Statutory Rules Church Instruments UK Ministerial Directions UK Ministerial Orders UK Statutory Rules and Orders Northern Ireland Statutory Rules and Orders -------------------------------------------- All Legislation originating from the EU Regulations originating from the EU Regulations originating from the EU that are amended by the UK Decisions originating from the EU Decisions originating from the EU that are amended by the UK Directives originating from the EU European Union Treaties -------------------------------------------- All Draft Legislation UK Draft Statutory Instruments Scottish Draft Statutory Instruments Northern Ireland Draft Statutory Rules -------------------------------------------- All Impact Assessments UK Impact Assessments 
+ Search 
+ Advanced Search 
+ The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017
+ You are here:
+ UK Statutory Instruments 
+ 2017 No. 692 
+ PART 4 
+ Regulation 40
+ Table of Contents 
+ Content 
+ Explanatory Memorandum 
+ Impact Assessments 
+ More Resources 
+ Previous:
+ Provision 
+ Next:
+ Provision 
+ Plain View 
+ Print Options 
+ What Version
+ Latest available (Revised) 
+ Original (As made) 
+ Advanced Features
+ Show Geographical Extent (e.g. E ngland, W ales, S cotland and N orthern I reland) 
+ Show Timeline of Changes 
+ Opening Options
+ Open whole Instrument 
+ Open Instrument without Schedules 
+ Open Schedules only 
+ More Resources
+ Original: King's Printer Version 
+ View more 
+ Changes over time for: Section 40
+ Alternative versions:
+ 26/06/2017 - Amendment 
+ 25/05/2018 - Amendment 
+ 06/10/2020 - Amendment 
+ 01/09/2023 - Amendment 
+ Changes to legislation:
+ The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, Section 40 is up to date with all changes known to be in force on or before 26 December 2026. There are changes that may be brought into force at a future date. Changes that have been made appear in the content and are referenced with annotations. 
+ Changes to Legislation
+ Revised legislation carried on this site may not be fully up to date. Changes and effects are recorded by our editorial team in lists which can be found in the ‘Changes to Legislation’ area. Where those effects have yet to be applied to the text of the legislation by the editorial team they are also listed alongside the legislation in the affected provisions. Use the ‘more’ link to open the changes and effects relevant to the provision you are viewing.
+ View outstanding changes
+ Changes and effects yet to be applied to Regulation 40:
+ Sch. 6 para. 7(ga) inserted by S.I. 2026/621 reg. 36(b) 
+ reg. 34A inserted by S.I. 2026/621 reg. 20 
+ Changes and effects yet to be applied to the whole Instrument associated Parts and Chapters:
+ Whole provisions yet to be inserted into this Instrument (including any effects on those provisions):
+ Sch. 6 para. 7(ga) inserted by S.I. 2026/621 reg. 36(b) 
+ reg. 34A inserted by S.I. 2026/621 reg. 20 
+ Record-keeping U.K. 
+ This section has no associated Explanatory Memorandum 
+ 40. —(1) Subject to paragraph (5), a relevant person must keep the records specified in paragraph (2) for at least the period specified in paragraph (3).
+ (2) The records are—
+ (a) a copy of any documents and information obtained by the relevant person to satisfy the customer due diligence requirements in regulations 28, 29 and 33 to 37 [ F1 and the requirements of regulation 30A ] [ F2 , and of regulations 64C and 64G(1) ] ; 
+ (b) sufficient supporting records (consisting of the original documents or copies) in respect of a transaction (whether or not the transaction is an occasional transaction) which is the subject of customer due diligence measures or ongoing monitoring to enable the transaction to be reconstructed. 
+ [ F3 (c) in the case of an inter-cryptoasset business transfer, in addition to the records referred to in sub-paragraphs (a) and (b), any documents and information received by an intermediary cryptoasset business and the cryptoasset business of a beneficiary by virtue of the obligations under regulations 64C(1), (2) and (7), or received by them pursuant to a request under regulation 64D(2)(a) or 64E(2)(a); and 
+ (d) in the case of an unhosted wallet transfer, in addition to the records referred to in sub-paragraphs (a) and (b), any documents and information received by a cryptoasset business pursuant to a request under regulation 64G(1). ] 
+ (3) Subject to paragraph (4), the period is five years beginning on the date on which the relevant person knows, or has reasonable grounds to believe—
+ (a) that the transaction is complete, for records relating to an occasional transaction; or 
+ (b) that the business relationship has come to an end for records relating to— 
+ (i) any transaction which occurs as part of a business relationship, or 
+ (ii) customer due diligence measures taken in connection with that relationship. 
+ (4) A relevant person is not required to keep the records referred to in paragraph (3)(b)(i) for more than 10 years.
+ (5) Once the period referred to in paragraph (3), or if applicable paragraph (4), has expired, the relevant person must delete any personal data obtained for the purposes of these Regulations unless—
+ (a) the relevant person is required to retain records containing personal data— 
+ (i) by or under any enactment, or 
+ (ii) for the purposes of any court proceedings; 
+ (b) the data subject has given consent to the retention of that data; or 
+ (c) the relevant person has reasonable grounds for believing that records containing the personal data need to be retained for the purpose of legal proceedings. 
+ (6) A relevant person who is relied on by another person must keep the records specified in paragraph (2) for the period referred to in paragraph (3) or, if applicable, paragraph (4).
+ (7) A person referred to in regulation 39(3) (“A”) who is relied on by a relevant person (“B”) must, if requested by B within the period referred to in paragraph (3) or, if applicable, paragraph (4), immediately—
+ (a) make available to B any information about the customer, any person purporting to act on behalf of the customer and any beneficial owner of the customer, which A obtained when applying customer due diligence measures; and 
+ (b) forward to B copies of any identification and verification data and other relevant documents on the identity of the customer, any person purporting to act on behalf of the customer and any beneficial owner of the customer, which A obtained when applying those measures. 
+ (8) Paragraph (7) does not apply where a relevant person applies customer due diligence measures by means of an agent or an outsourcing service provider (within the meaning of regulation 39(8)).
+ (9) For the purposes of this regulation—
+ (a) B relies on A where B does so in accordance with regulation 39(1); 
+ (b) “ copy ” means a copy of the original document which would be admissible as evidence of the original document in court proceedings; 
+ [ F4 (c) “ data subject ” has the same meaning as in the Data Protection Act 2018 (see section 3 of that Act); 
+ (d) “ personal data ” has the same meaning as in Parts 5 to 7 of that Act (see section 3(2) and (14) of that Act). ] 
+ [ F5 (e) “beneficiary”, “cryptoasset business”, “ inter-cryptoasset business transfer ”, “ intermediary cryptoasset business ” and “ unhosted wallet transfer ” have the meanings given by regulation 64B. ] 
+ Textual Amendments
+ F1 Words in reg. 40(2)(a) inserted (6.10.2020) by The Money Laundering and Terrorist Financing (Amendment) (EU Exit) Regulations 2020 (S.I. 2020/991) , regs. 1(2) , 4(4) 
+ F2 Words in reg. 40(2)(a) inserted (1.9.2023) by The Money Laundering and Terrorist Financing (Amendment) (No. 2) Regulations 2022 (S.I. 2022/860) , regs. 1(3) , 5(4)(a) 
+ F3 Reg. 40(2)(c) (d) inserted (1.9.2023) by The Money Laundering and Terrorist Financing (Amendment) (No. 2) Regulations 2022 (S.I. 2022/860) , regs. 1(3) , 5(4)(b) 
+ F4 Reg. 40(9)(c)(d) substituted for reg. 40(9)(c) (25.5.2018) by Data Protection Act 2018 (c. 12) , s. 212(1) , Sch. 19 para. 414 (with ss. 117 , 209 , 210 ); S.I. 2018/625 , reg. 2(1)(g) 
+ F5 Reg. 40(9)(e) inserted (1.9.2023) by The Money Laundering and Terrorist Financing (Amendment) (No. 2) Regulations 2022 (S.I. 2022/860) , regs. 1(3) , 5(4)(c) 
+ Previous:
+ Provision 
+ Next:
+ Provision 
+ Back to top 
+ Options/Help
+ Print Options
+ Print The Whole
+ Instrument
+ PDF The Whole
+ Instrument 
+ Web page The Whole
+ Instrument 
+ Print The Whole
+ Part
+ PDF The Whole
+ Part
+ Web page The Whole
+ Part
+ Print This
+ Section
+ only
+ PDF This
+ Section
+ only
+ Web page This
+ Section
+ only
+ You have chosen to open
+ The Whole
+ Instrument
+ The Whole
+ Instrument you have selected contains over
+ 200 provisions and might take some time to download. You
+ may also experience some issues with your browser, such as an alert box that a script is taking a
+ long time to run.
+ Would you like to continue?
+ Continue to open 
+ You have chosen to open
+ The Whole
+ Instrument as a PDF
+ The Whole
+ Instrument you have selected contains over
+ 200 provisions and might take some time to download.
+ Would you like to continue?
+ Continue to open 
+ You have chosen to open the Whole Instrument
+ The Whole Instrument you have selected contains over 200 provisions and might take some time to download. You may also experience some issues with your browser, such as an alert box that a script is taking a long time to run.
+ Would you like to continue?
+ Continue to open 
+ Legislation is available in different versions:
+ Latest Available (revised): The latest available updated version of the legislation incorporating changes made by subsequent legislation and applied by our editorial team. Changes we have not yet applied to the text, can be found in the ‘Changes to Legislation’ area.
+ Original (As Enacted or Made): The original version of the legislation as it stood when it was enacted or made. No changes have been applied to the text.
+ See additional information alongside the content
+ Geographical Extent:
+ Indicates the geographical area that this provision applies to. For further information see ‘Frequently Asked Questions’.
+ Show Timeline of Changes:
+ See how this legislation has or could change over time. Turning this feature on will show extra navigation options to go to these specific points in time. Return to the latest available version by using the controls above in the What Version box.
+ Opening Options
+ Different options to open legislation in order to view more content on screen at once
+ Explanatory Memorandum
+ Explanatory Memorandum sets out a brief statement of the purpose of a Statutory Instrument and provides information about its policy objective and policy implications. They aim to make the Statutory Instrument accessible to readers who are not legally qualified and accompany any Statutory Instrument or Draft Statutory Instrument laid before Parliament from June 2004 onwards.
+ More Resources
+ Access essential accompanying documents and information for this legislation item from this tab. Dependent on the legislation item being viewed this may include:
+ the original print PDF of the as enacted version that was used for the print copy
+ lists of changes made by and/or affecting this legislation item
+ confers power and blanket amendment details
+ all formats of all associated documents
+ correction slips
+ links to related legislation and further information resources
+ Impact Assessments
+ Impact Assessments generally accompany all UK Government interventions of a regulatory nature that affect the private sector, civil society organisations and public services. They apply regardless of whether the regulation originates from a domestic or international source and can accompany primary (Acts etc) and secondary legislation (SIs). An Impact Assessment allows those with an interest in the policy area to understand:
+ Why the government is proposing to intervene;
+ The main options the government is considering, and which one is preferred;
+ How and to what extent new policies may impact on them; and,
+ The estimated costs and benefits of proposed measures.
+ Timeline of Changes
+ This timeline shows the different points in time where a change occurred. The dates will coincide with the earliest date on which the change (e.g an insertion, a repeal or a substitution) that was applied came into force. The first date in the timeline will usually be the earliest date when the provision came into force. In some cases the first date is 01/02/1991 (or for Northern Ireland legislation 01/01/2006). This date is our basedate. No versions before this date are available. For further information see the Editorial Practice Guide and Glossary under Help.
+ More Resources
+ Use this menu to access essential accompanying documents and information for this legislation item. Dependent on the legislation item being viewed this may include:
+ the original print PDF of the as made version that was used for the print copy
+ correction slips
+ Click 'View More' or select 'More Resources' tab for additional information including:
+ lists of changes made by and/or affecting this legislation item
+ confers power and blanket amendment details
+ all formats of all associated documents
+ links to related legislation and further information resources
+ The data on this page is available in the alternative data formats listed: HTML5 alternative version 
+ HTML snippet alternative version 
+ PDF alternative version 
+ XML alternative version 
+ Akoma Ntoso alternative version 
+ HTML RDFa alternative version 
+ RDF/XML alternative version 
+ Help 
+ About us 
+ Site map 
+ Accessibility 
+ Contact us 
+ Privacy notice 
+ Cookies 
+ Fair use policy 
+ All content is available under the Open Government Licence v3.0 except where otherwise stated . This site additionally contains content derived from EUR-Lex, reused under the terms of the Commission Decision 2011/833/EU on the reuse of documents from the EU institutions. For more information see the EUR-Lex public statement on re-use . 
+ © Crown and database right

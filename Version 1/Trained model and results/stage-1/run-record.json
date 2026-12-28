@@ -1,0 +1,56 @@
+{
+  "stage": "1, reading",
+  "finished": "2026-12-27 03:13",
+  "computer": "Laptop",
+  "device": "NVIDIA GeForce GTX 1650",
+  "pytorch": "2.14.1+cu126",
+  "parameters": 5316608,
+  "word_pieces": 2000,
+  "learned_pieces": 531473,
+  "held_back_pieces": 59063,
+  "steps": 2500,
+  "minutes": 46.61,
+  "stop_reason": "stopped by hand: held-back loss no longer improving",
+  "best_step": 1500,
+  "best_held_back_loss": 2.9166,
+  "peak_graphics_memory_gb": null,
+  "settings": {
+    "_about": "All working numbers of UK AML in one place (UK-MOD-03). Starting values from the specification (C13, C22). Change a value here, never in the code.",
+    "random_seed": 1337,
+    "word_pieces": 2000,
+    "max_question_characters": 200,
+    "max_answer_characters": 300,
+    "model": {
+      "layers": 6,
+      "attention_heads": 8,
+      "width": 256,
+      "context_pieces": 256,
+      "dropout": 0.1
+    },
+    "parameter_limits": {
+      "lowest": 4000000,
+      "highest": 6000000
+    },
+    "stage_1_reading": {
+      "batch_size": 32,
+      "learning_rate": 0.0006,
+      "max_steps": 20000,
+      "warmup_steps": 200,
+      "weight_decay": 0.1,
+      "check_batches": 20,
+      "held_back_share": 0.1
+    },
+    "stage_2_practice": {
+      "batch_size": 32,
+      "learning_rate": 0.0002,
+      "max_steps": 6000,
+      "warmup_steps": 100,
+      "weight_decay": 0.1,
+      "held_back_wording": "P8"
+    },
+    "time_limit_minutes_per_stage": 120,
+    "graphics_memory_limit_gb": 3.5,
+    "save_every_steps": 250,
+    "answer_time_limit_seconds": 10
+  }
+}
