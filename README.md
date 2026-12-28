@@ -61,6 +61,17 @@ The chart shows how wrong the predictions were, so lower is better. The result o
 
 </details>
 
+## The work behind it
+
+The [How it was built](How%20it%20was%20built) folder holds everything used to make the model:
+
+| Folder | What is inside |
+| --- | --- |
+| [Source documents](How%20it%20was%20built/Source%20documents) | The legislation and guidance the model read, as plain text |
+| [Training questions](How%20it%20was%20built/Training%20questions) | The 203 approved question and answer pairs, the practice questions and the check questions |
+| [Programs](How%20it%20was%20built/Programs) | The Python programs for each step, with their tests |
+| [Trained model and results](How%20it%20was%20built/Trained%20model%20and%20results) | The training records, the marks and the final test |
+
 ## What happens when you ask a question
 
 1. **Topic check.** If the question has none of the known topic words, you get a fixed reply.
@@ -90,7 +101,7 @@ The final test was marked against the approved answers. It covers three of the e
 - **It does not follow changes in the law.** Its answers are based on text from December 2026.
 - **It does not show its sources.** Always check the official guidance.
 
-## Files
+## Files for the live page
 
 | File | What it is |
 | --- | --- |
@@ -99,17 +110,6 @@ The final test was marked against the approved answers. It covers three of the e
 | `model.bin`, `model.json` | The model's parameters, and where each table starts |
 | `word-pieces.json` | The 2,000 word pieces |
 | `topic-words.json` | The words for the topic check |
-
-The [Version 1](Version%201) folder shows how the model was built:
-
-| Folder | What is inside |
-| --- | --- |
-| [Source documents](Version%201/Source%20documents) | The legislation and guidance the model read, as plain text |
-| [Training questions](Version%201/Training%20questions) | The 203 approved question and answer pairs, the practice questions and the check questions |
-| [Programs](Version%201/Programs) | The Python programs for each step, with their tests |
-| [Trained model and results](Version%201/Trained%20model%20and%20results) | The training records, the marks and the final test |
-
-`word-pieces.json`, `topic-words.json` and `ukaml.js` are not repeated in that folder. To run the programs, copy the two `.json` files into `Version 1/Programs` and `ukaml.js` into `Version 1/Programs/page`.
 
 ## Sources and licence
 
