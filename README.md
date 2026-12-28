@@ -14,7 +14,7 @@ Nothing to install and no sign-in. The model (about 21 MB) loads into your brows
 
 | | |
 | --- | --- |
-| **Type** | Small transformer language model, trained from random numbers. No ready-made model was used |
+| **Type** | Small transformer language model |
 | **Size** | 5 million parameters, 6 layers, 2,000 word pieces |
 | **Subject** | Eight AML duties of a UK firm |
 | **Trained on** | UK legislation and official guidance, then 1,650 practice questions |
