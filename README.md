@@ -15,7 +15,7 @@ Nothing to install and no sign-in. The model (about 21 MB) loads into your brows
 | | |
 | --- | --- |
 | **Type** | Small transformer language model, trained from random numbers. No ready-made model was used |
-| **Size** | 5,316,608 parameters, 6 layers, 2,000 word pieces |
+| **Size** | 5 million parameters, 6 layers, 2,000 word pieces |
 | **Subject** | Eight AML duties of a UK firm |
 | **Trained on** | UK legislation and official guidance, then 1,650 practice questions |
 | **Trained with** | Python and PyTorch, on a laptop with a 4 GB graphics card |
