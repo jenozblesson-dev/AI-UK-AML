@@ -24,6 +24,10 @@ This chart shows stage 1. The loss measures how wrong the predictions are, so lo
 
 ![Loss during stage 1. The loss on practice text keeps falling. The loss on unseen text is lowest at step 1,500.](training-chart.png)
 
+This diagram shows how stage 2 ran. It works like stage 1, but with approved questions and answers.
+
+![Flow chart: one training step picks 32 practice lines, predicts the answers, compares and adjusts. Every 250 steps the model is tested, until 6,000 steps are done.](training-loop-answers.png)
+
 ## What happens to a question
 
 - The model runs inside your own browser (`ukaml.js`, plain JavaScript, no library). There is no server: your questions are not sent anywhere.
