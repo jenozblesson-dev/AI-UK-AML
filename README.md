@@ -2,6 +2,8 @@
 
 **A small AI language model, built from scratch, that answers questions about UK anti-money laundering (AML) rules.**
 
+Part of [my portfolio](https://jenozblesson-dev.github.io/) of AML and AI projects.
+
 ### [Try it in your browser](https://jenozblesson-dev.github.io/AI-UK-AML/)
 
 Nothing to install and no sign-in. The model (about 21 MB) loads into your browser and runs there, so your questions are not sent anywhere.
